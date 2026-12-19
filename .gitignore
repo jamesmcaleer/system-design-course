@@ -1,0 +1,5 @@
+# Sealed lab rubrics: only their hashes are committed
+sealed/
+# Local-only material that stays out of the public repo
+private/
+.DS_Store
