@@ -4,7 +4,7 @@ Working plan, built backwards from [end-state.md](end-state.md) and the [topic m
 
 ## Calendar and time
 
-- **Semester:** Jan 19 – May 8, 2027 (15.6 weeks). Off: spring break Mar 6–14, and one week for nationals (sometime in April).
+- **Semester:** Jan 19 – May 8, 2027 (15.6 weeks). Off: spring break Mar 6–14, and nationals Mar 29 – Apr 4 (the tournament is Mar 31 – Apr 3).
 - **Working weeks:** about 13.5. Capstone: 2 weeks. Units: about 11.5 weeks.
 - **Hours:** about 7–8 a week, mostly Tuesday and Thursday, plus about half a weekend day. Other fixed commitments: classes Mon/Wed/Fri, volleyball twice a week, and in the second half of the semester a Wednesday-evening class.
 - **Available:** about 95 h at 7 h/week, about 108 h at 8 h/week.

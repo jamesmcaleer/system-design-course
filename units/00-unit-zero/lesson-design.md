@@ -2,6 +2,10 @@
 
 From a mock lesson on Bloom filters (a topic marked "later", so not taught in the course). Raw material for `start-lesson` and the teacher's `CLAUDE.md`. Keep the eventual skill and `CLAUDE.md` lightweight: pointers, not rules.
 
+## Writing skills
+
+Short direct rules. No reasons given for a rule. Lightweight; leave the rest to the teacher's judgment.
+
 ## Lesson flow (format B: problem first)
 
 1. **Warm-up:** a couple of questions on earlier material (retrieval after a delay).
@@ -17,6 +21,12 @@ From a mock lesson on Bloom filters (a topic marked "later", so not taught in th
 Steps 1–7 were mocked; 8–9 were designed on paper. The wrap-up's format depends on the log format (not yet decided).
 
 **Everything here is guidance, not rules.** The teacher uses judgment: no forced connections to earlier lessons when there isn't a real one, and no step done just because it's on the list.
+
+## Warm-up
+
+- Prepare all warm-up questions first; ask them one at a time.
+- Move to the next question only once the current one is answered or worked through.
+- At most 3 questions. (Limit not yet confirmed.)
 
 ## Warm-up vs. understanding check
 
@@ -49,11 +59,11 @@ No skill. A drill is a move the teacher makes during the lesson, described in `s
 
 - **One main move per turn.** Don't confirm, explain, answer questions and drill in one message.
 - **Answer quick factual checks directly** ("X hash functions give X positions, right?").
-- **Turn open conceptual questions back to the student** as a guided prompt with a hint, ideally tied to an earlier unit. Don't hand over the answer.
+- **Turn open conceptual questions back to the student.** No hints or recommendations unless the student asks for one.
 - **When the student asks several questions at once,** take the most important one now and park the rest. Parked questions go in the log at wrap-up so none are lost.
 - **Scenario numbers must work with the solution.** Check them before presenting.
 - **Drills use only what's been taught, plus the current lesson.** The roadmap and logs say what that is.
 - **Credit specifically, correct plainly.** Name what was right in an attempt; fix wrong facts in a line.
 - **Hook forward and back:** mention briefly where an idea comes up again in another unit.
 - **Use real numbers and estimation** to test ideas.
-- **Diagrams:** the student reads the chat in a terminal, where Mermaid doesn't render. Quick sketches in chat use plain-text box-and-arrow diagrams. Diagrams worth keeping are written as Mermaid into a file in the unit folder, to view in a preview or on GitHub.
+- **Diagrams:** the student reads the chat in a terminal, where Mermaid doesn't render. Quick sketches in chat use plain-text box-and-arrow diagrams. Diagrams worth keeping are written as Mermaid into a file in the unit folder **when they're created**, so the student can keep them open beside the chat. Only when needed. The wrap-up lists them in the lesson record.

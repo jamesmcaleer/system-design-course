@@ -81,3 +81,9 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 **D31. Files are arranged for how Claude naturally works, not governed by lookup rules.** Descriptive filenames let a folder listing show what's relevant; Claude opens only what it needs (for example, an old record that makes a good warm-up). *Gives up:* guaranteed lookup behavior.
 
 **D32. Templates live with the skill that uses them** (the lesson record template with `wrap-lesson`). The design doc template likely belongs in the lab template repo, pending the "design work, day to day" research. *Gives up:* one templates folder.
+
+**D33. The roadmap is one file, `course/roadmap.md`, in a fixed format** (written at the top of the file): one section per unit with planned dates per unit, a numbered lesson list with type and status, record filenames taken from the lesson's number and title, and no sub-points added after the fact. *Gives up:* per-lesson dates.
+
+**D34. Every unit opens with an intro lesson:** a high-level tour that names each of the unit's ideas and places it on the system map before going into detail. Lesson types: intro, concept, walkthrough, lab prep, lab, grading. *Gives up:* nothing significant.
+
+**D35. Walkthroughs build a real system, built by the teacher,** in `units/NN-unit-title/walkthrough/`, starting with a design doc. The teacher walks the student through each step, keeps them involved with questions, and has them run and test it. The lab differs: the student designs and the builder builds. *Gives up:* the student designing in the walkthrough.

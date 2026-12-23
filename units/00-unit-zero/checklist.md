@@ -14,14 +14,14 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
 - [ ] **Lesson design:** mostly done (D27–D29, [lesson-design.md](lesson-design.md)).
   - Is a check for understanding needed in lab prep?
   - Test whether Mermaid renders in the VS Code extension's chat.
-- [ ] **Skills and the teacher's `CLAUDE.md`:** lightweight, built from the lesson design.
-  - Final names, responsibilities, order, and who calls each one.
-  - `check-understanding` and `wrap-lesson`: separate, or one runs the other?
+- [ ] **Skills and the teacher's `CLAUDE.md`:** lesson skills (`start-lesson`, `check-understanding`, `wrap-lesson`) and the teacher's `CLAUDE.md` drafted.
+  - Remaining: lab skills (`seal-lab-rubric`, `create-lab`, `grade-lab`), with the labs item.
 - [ ] **Repo and persistence:** layout and lesson records decided (D30–D32).
   - Remaining: what `lab.md` holds (with the labs item).
   - Templates: design doc and lab README. Model them on real-world examples first.
   - README progress: heatmap, completion indicator, Action vs. by hand.
 - [ ] **Labs**
+  - Fill in `start-lesson`'s lab prep, lab and grading sections.
   - What a lab's deliverable is (depends on "design work day to day" below).
   - The lab template repo: contents and the builder's `CLAUDE.md`.
   - How lab notes flow back to the teacher.
