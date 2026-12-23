@@ -1,6 +1,6 @@
 # Draft decisions
 
-Mock ADRs: decisions that feel settled but can still change during Unit 0. When one is final, it becomes a numbered ADR in [course/decisions/](../course/decisions/) and is removed from this list.
+Mock ADRs: decisions that feel settled but can still change during Unit 0. When one is final, it becomes a numbered ADR in [course/decisions/](../../course/decisions/) and is removed from this list.
 
 Format: **Decision.** Why. *Gives up:* what it costs.
 
@@ -49,3 +49,35 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 **D18. Teacher mode is off during Unit 0.** Unit 0 designs the course collaboratively; the teacher role starts in Unit 1. *Gives up:* nothing.
 
 **D19. Case studies come only from public sources**, across many companies.
+
+## Course arc
+
+**D20. Show the whole system early, then zoom in.** An early unit builds a low-resolution but working version of a complete system, so every later topic has a place on a map the student already knows. *Gives up:* starting with depth on any one component.
+
+**D21. Each lab is a new problem, not one system that grows.** Each lab rebuilds a baseline system for a different use case (repeated practice), and its challenge is the new pattern. Labs can pick whatever problem best shows their pattern, including problems where some components don't belong. *Gives up:* the continuity of one system, and some time spent rebuilding the baseline in each lab.
+
+**D22. Case studies run through the whole course,** inside lessons and understanding checks, starting at the low-resolution stage. They're not a phase saved for the end. *Gives up:* nothing significant.
+
+**D23. Phase sequence:** see the whole system → one server, deep → scale it out (midpoint) → make it correct and decoupled → make it survive and operate → capstone. Phases aren't units; a phase can become one or more units. *Gives up:* topic-by-topic (textbook) order.
+
+**D24. Lab size fits its purpose.** Small labs (U1, U3, U5) answer one question by measuring: no separate walkthrough (the concept lessons' drills cover it), short lab prep and grading. Full labs (U2, U4, U6, U7) use the whole walkthrough → prep → lab → grading sequence. Lab work is design, diagrams, directing the builder, reading code and measuring, not writing code. *Gives up:* uniform labs, and a walkthrough before small labs.
+
+**D25. Seven units plus a capstone, with topics split into core, mention and later.** Correctness and async are merged into one unit with a shared lab. See [units-draft.md](units-draft.md). Plan to follow it, and revisit only after comparing the real hours from units 1–2. *Gives up:* covering every topic in depth, and separate units for correctness and async.
+
+**D26. No textbook backbone.** *Designing Data-Intensive Applications* isn't used to structure the course; the topic map, end state and units draft do that. *Gives up:* a ready-made, well-tested topic order.
+
+## Lessons
+
+**D27. Lessons are problem first:** warm-up → problem → attempt → build on it and name the concept → explain → explain-back → drills → case study → understanding check → wrap-up. The flow and teaching pointers are guidance, left to the teacher's judgment. See [lesson-design.md](lesson-design.md). *Gives up:* the predictability of explaining first.
+
+**D28. Case studies cite real public sources, checked on the web during the lesson.** *Gives up:* speed; a case study from memory would be faster but might be invented.
+
+**D29. The understanding check covers this lesson; the warm-up covers older material.** Shaky answers are worked on before the lesson ends, not just recorded. *Gives up:* a fixed lesson length.
+
+## Persistence
+
+**D30. Each lesson's record lives in its unit folder (`units/NN-topic/lessons/MM-topic.md`); there's no separate `log/`.** The record is the log. Its front matter (`dates` lists every day worked, `hours` is the student's rough estimate, `status` is done or partial) feeds the heatmap and calibration. Sections: Covered (numbered, in lesson order, with concrete scenarios and numbers), Understanding (one line per topic: solid / shaky / missed / not assessed), Parked questions, Case studies, Diagrams. See [mock-lesson-record.md](mock-lesson-record.md). *Gives up:* one chronological folder.
+
+**D31. Files are arranged for how Claude naturally works, not governed by lookup rules.** Descriptive filenames let a folder listing show what's relevant; Claude opens only what it needs (for example, an old record that makes a good warm-up). *Gives up:* guaranteed lookup behavior.
+
+**D32. Templates live with the skill that uses them** (the lesson record template with `wrap-lesson`). The design doc template likely belongs in the lab template repo, pending the "design work, day to day" research. *Gives up:* one templates folder.

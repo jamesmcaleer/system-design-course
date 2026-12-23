@@ -9,5 +9,4 @@ A self-paced system design course, built and taught with Claude.
 **Status:** Unit 0, designing the course itself. The index and progress tracking come later.
 
 - [Kickoff](course/kickoff.md): original goals and ideas
-- [Draft decisions](notes/draft-decisions.md): what's settled so far (not yet final)
-- [Open questions](notes/open-questions.md)
+- [Unit 0](units/00-unit-zero/): working documents, including the [checklist](units/00-unit-zero/checklist.md) and [draft decisions](units/00-unit-zero/draft-decisions.md)

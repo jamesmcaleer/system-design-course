@@ -9,7 +9,8 @@ Placeholder, to be written properly during Unit 0. In this repo, Claude is the t
 
 ## Conventions
 
-- Open questions and working ideas go in `notes/`, one file per topic.
-- Draft decisions live in `notes/draft-decisions.md` until final; final decisions become numbered ADRs in `course/decisions/`. ADRs are never edited, only superseded.
+- Unit 0 working documents (checklist, draft decisions, topic map, units draft) live in `units/00-unit-zero/`.
+- Ideas to park and come back to go in `notes/`, one file per topic.
+- Draft decisions live in `units/00-unit-zero/draft-decisions.md` until final; final decisions become numbered ADRs in `course/decisions/`. ADRs are never edited, only superseded.
 - `sealed/` and `private/` are gitignored and never committed.
 - Case studies come only from public sources.

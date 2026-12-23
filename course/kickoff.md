@@ -1,6 +1,6 @@
 # Kickoff
 
-The course's starting point, distilled from the first planning conversation (December 2026). It's a record of the original intent, not a spec. Where [draft decisions](../notes/draft-decisions.md) or ADRs in [decisions/](decisions/) say otherwise, they win.
+The course's starting point, distilled from the first planning conversation (December 2026). It's a record of the original intent, not a spec. Where [draft decisions](../units/00-unit-zero/draft-decisions.md) or ADRs in [decisions/](decisions/) say otherwise, they win.
 
 ## Thesis
 
