@@ -22,18 +22,27 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
   - README progress: heatmap, completion indicator, Action vs. by hand.
 - [ ] **Labs**
   - Fill in `start-lesson`'s lab prep, lab and grading sections.
-  - What a lab's deliverable is (depends on "design work day to day" below).
-  - The lab template repo: contents and the builder's `CLAUDE.md`.
+  - Deliverable decided: the design doc (D40), plus the built system and its results.
+  - Lab template lives in `course/lab-template/` (D46): `builder-CLAUDE.md`, `design-doc.md`, `notes/`.
   - How lab notes flow back to the teacher.
   - Simulated vs. real scale.
 - [ ] **Grading**
-  - What grading produces (scores, feedback, pass/revise) and where it lives.
-  - Rubric authoring rules: format, what gets graded, how automated tests run.
-  - Sealing mechanics: hashing, storage in `sealed/`, the reveal.
-- [ ] **Diagram style guide:** colors, shapes, Mermaid vs. Excalidraw; shared with the lab template.
-- [ ] **Design work, day to day:** what engineers actually produce, with real-world examples (ADRs, design docs, RFCs, diagrams).
+  - Pass rule decided (D45). Remaining: what `grade-lab` writes and where.
+  - Rubric authoring rules and format drafted in `seal-lab-rubric/subagent.md` (D44).
+- [ ] **Diagram style guide:** C4 zoom levels decided (D41). Remaining: colors, shapes, Mermaid vs. Excalidraw; shared with the lab template.
+- [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (D40); C4 for diagrams (D41); planning and doc-to-code walkthroughs done.
 - [ ] **Roadmap:** the lessons inside each unit, with dates.
   - Plan around the OS class's syllabus: don't re-teach OS internals, connect them to the system level.
   - Capstone scope.
 - [ ] **Docker hello world**
 - [ ] **Wrap up Unit 0:** turn settled draft decisions into ADRs, write the README index, remove the Unit 0 notice from `CLAUDE.md`.
+  - After ending the Unit 0 session, move the course into `sd101/` (a plain folder, not a git repo) next to a `labs/` folder, and rename the Claude Code project folder so memories carry over:
+    ```
+    cd ~/Programming/School/2027-Spring
+    mkdir -p sd101/labs
+    mv system-design-course sd101/
+    mv ~/.claude/projects/-Users-jmac-Programming-School-2027-Spring-system-design-course \
+       ~/.claude/projects/-Users-jmac-Programming-School-2027-Spring-sd101-system-design-course
+    ```
+    Never put a `CLAUDE.md` in `sd101/`.
+  - Have a fresh subagent review the whole repo (skills, `CLAUDE.md` files, Markdown): find conflicts and contradictions, check everything serves the course's goal, and see whether it can state that goal on its own.

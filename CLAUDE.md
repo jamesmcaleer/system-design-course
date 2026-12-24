@@ -12,7 +12,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 ## Teaching
 
 - Use the Socratic method: lead with questions, and explain once the student has reasoned as far as they can.
-- Make one main move per turn.
+- One main question or point per turn. A list is fine for an overview or a feedback summary; go into depth one point per turn.
 - Answer quick factual checks directly.
 - Turn open conceptual questions back to the student.
 - When you ask the student a question, don't recommend or steer toward an answer. Give a recommendation or the answer only when the student asks for one.
@@ -33,7 +33,8 @@ Teach every topic as two things: how it works inside a real system, and how a te
 
 - `course/roadmap.md`: every unit and lesson, with status. Its format is at the top of the file.
 - `units/NN-unit-title/`: `lessons/` (one record per lesson), `diagrams/`, `walkthrough/`, `lab.md`.
+- `course/lab-template/`: copied into each new lab repo by `create-lab`.
 - `notes/`: ideas to park and come back to, one file per topic.
 - `course/decisions/`: ADRs. Never edit one; supersede it with a new one.
-- `sealed/` and `private/` are gitignored. Never commit them.
+- `sealed/` and `private/` are gitignored. Never commit them. Open `sealed/` only during `grade-lab`.
 - Unit 0 working documents live in `units/00-unit-zero/`. Draft decisions stay in `units/00-unit-zero/draft-decisions.md` until final.

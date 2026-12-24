@@ -16,7 +16,7 @@ disable-model-invocation: true
 ## Warm-up
 
 - Prepare up to 3 questions on older material: shaky topics, parked questions, or an earlier lesson that connects to this one.
-- Ask them one at a time. Move on only when the current one is answered or worked through.
+- Ask one per turn. Move on only when the current one is answered or worked through.
 
 ## Lesson types
 
@@ -34,11 +34,17 @@ disable-model-invocation: true
 - Walk the student through each step as you build it. Point back to concepts already taught instead of re-teaching them.
 - Keep the student involved: ask them questions, take theirs, and have them run and test the system.
 
-**lab prep**: Steps to be defined with the lab design.
+**lab prep**: Prepare the student to start the lab.
+- Early in the lesson, expand the roadmap's lab idea into a lab brief. Write it to `units/NN-unit-title/lab.md` using `lab-brief-template.md`.
+- State outcomes with numbers. Never name solutions, components or technologies.
+- Never help with the design. Only clear up ambiguities in the lab brief and act as a sounding board when the student is confused about a concept.
+- When the lab brief is final, the student runs `/seal-lab-rubric`, then `/create-lab`.
 
-**lab**: The lab happens in its own repo with the builder. Answer questions about it here; don't design it for the student.
+**grading**: Once the student says the lab is done, use `grade-lab`.
 
-**grading**: Use `grade-lab`.
+## Lab questions
+
+The lab itself happens in its own repo and isn't a lesson. When the student brings questions about a lab in progress, apply the lab prep limits: no design help. Log any change to the lab brief under Spec changes in `lab.md`.
 
 ## Finish
 

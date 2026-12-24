@@ -5,7 +5,7 @@ description: Check the student's understanding of the current lesson. Use when t
 
 # Check understanding
 
-- Prepare a few questions on this lesson's topics. Ask them one at a time.
+- Prepare a few questions on this lesson's topics. Ask one per turn.
 - Ask the student to apply the concepts to new situations, not to recall them.
 - Connect to earlier material only where a real connection exists. Don't quiz older material.
 - Where it fits, ask when the concept would be the wrong choice.

@@ -8,7 +8,7 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 
 **D1. The lesson is the atomic unit.** A unit contains many lessons. A Claude session lasts at least one lesson; a lesson takes as long as it takes. Sessions start with fresh context, so the repo has to make picking up the next lesson easy. *Gives up:* tracking time spent per lesson.
 
-**D2. Unit shape: intro lesson → concept lessons → walkthrough lesson → lab prep lesson → lab → grading lesson.** It's gradual release ("I do, we do, you do"): learn, build together, then build solo. *Gives up:* a lab in the middle of each unit.
+**D2. Unit shape: intro lesson → concept lessons → walkthrough lesson → lab prep lesson → lab → grading.** It's gradual release ("I do, we do, you do"): learn, build together, then build solo. *Gives up:* a lab in the middle of each unit.
 
 **D3. Every lesson has drills.** Drills are practical, interactive applications of a concept ("how would we build this one component?"), not production quality. In walkthrough lessons, the drills are build steps. *Gives up:* pure-theory lessons.
 
@@ -18,13 +18,13 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 
 ## Labs and grading
 
-**D6. Each lab is its own repo, created from a lab template and linked from its unit folder.** Claude Code loads `CLAUDE.md` files from parent folders, so a lab inside the course repo would see course context. The template carries the builder's `CLAUDE.md`, a `notes/` folder (for questions to bring to the grading lesson), and a copy of the diagram style guide. *Gives up:* one repo holding everything.
+**D6. Each lab is its own repo, created from a lab template and linked from its unit folder.** Claude Code loads `CLAUDE.md` files from parent folders, so a lab inside the course repo would see course context. The template carries the builder's `CLAUDE.md`, a `notes/` folder (for questions to bring to grading), and a copy of the diagram style guide. *Gives up:* one repo holding everything.
 
-**D7. Lab rubrics are sealed.** The rubric is written before the lab, only its hash is committed, and it's revealed after grading, so learning comes from finding mistakes rather than reading the answer first. A subagent writes the rubric so the teacher session never sees it and can't leak it. Rubric creation follows written authoring rules (format, what gets graded, how tests run). *Gives up:* knowing the criteria up front.
+**D7. Lab rubrics are sealed.** A subagent writes the rubric into `sealed/` (gitignored) before the lab, so the teacher session never knows it and can't steer the student. Only `grade-lab` opens it; it's revealed after grading. No hash: a hash proves the rubric wasn't changed but doesn't prevent reading, and tampering isn't a real risk. The lab brief states what's asked, numbers included; the rubric states how the work is judged (hidden tests of stated requirements, design quality, justified tradeoffs, measurement rigor, clarity) and adds no unstated requirements. Spec changes made mid-lab are logged in `lab.md`, and grading takes them into account. *Gives up:* knowing the criteria up front, and proof the rubric was unchanged.
 
-**D8. Lab prep order: expand the lab plan → seal the rubric → create the lab repo.** The design review in lab prep is question-only: the teacher may ask, not suggest designs. The lab prep session can stay open during the lab for questions. *Gives up:* design help from the teacher during the lab.
+**D8. Lab prep order: write the lab brief → seal the rubric → create the lab repo.** The lab prep session can stay open while the student builds. The teacher never helps with the design. It only clears up ambiguities in the lab brief and acts as a sounding board when the student is confused about a concept. *Gives up:* design help from the teacher during the lab.
 
-**D9. In the grading lesson, the student defends their choices before the rubric is revealed.** *Gives up:* nothing significant.
+**D9. No formal defense at grading.** The design doc, finished before the rubric is opened, already commits the student's reasoning; its alternatives section is the defense. The student may walk through their work at the start, ungraded. *Gives up:* a spoken defense before the reveal.
 
 **D10. Redos go through the student.** The student revises the design doc, the builder rebuilds, and the lab is graded again. The teacher explains but doesn't fix. *Gives up:* faster redos.
 
@@ -84,6 +84,40 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 
 **D33. The roadmap is one file, `course/roadmap.md`, in a fixed format** (written at the top of the file): one section per unit with planned dates per unit, a numbered lesson list with type and status, record filenames taken from the lesson's number and title, and no sub-points added after the fact. *Gives up:* per-lesson dates.
 
-**D34. Every unit opens with an intro lesson:** a high-level tour that names each of the unit's ideas and places it on the system map before going into detail. Lesson types: intro, concept, walkthrough, lab prep, lab, grading. *Gives up:* nothing significant.
+**D34. Every unit opens with an intro lesson:** a high-level tour that names each of the unit's ideas and places it on the system map before going into detail. Lesson types: intro, concept, walkthrough, lab prep, grading. The lab itself happens in its own repo and isn't a roadmap lesson; after lab prep, the next lesson is grading. *Gives up:* nothing significant.
 
 **D35. Walkthroughs build a real system, built by the teacher,** in `units/NN-unit-title/walkthrough/`, starting with a design doc. The teacher walks the student through each step, keeps them involved with questions, and has them run and test it. The lab differs: the student designs and the builder builds. *Gives up:* the student designing in the walkthrough.
+
+## Labs
+
+**D36. The builder never sees the lab brief.** The lab brief lives in the course repo (`lab.md`). The student turns it into their own design doc, written and sketched by hand if they like; the builder may reformat it into Markdown and Mermaid verbatim, errors included, without judging it. *Gives up:* builder help with the design.
+
+**D37. Design is the student's; implementation is the builder's.** The design doc covers everything down to modules and their high-level APIs. The builder implements inside modules, lists every implementation choice it makes, and never fills design gaps: where the doc is unclear on design, it names the unclear part and asks, without recommendations. The student answers by updating the doc. The build happens in small increments, each one reviewed by the student, code included. *Gives up:* speed, and a fully specified implementation.
+
+**D38. Mid-lab questions go to the teacher in the course repo** (the lab prep session, or a new session on the roadmap's lab step). The teacher clarifies without designing, and can change the lab brief's specifications if the student hits a real problem. *Gives up:* nothing significant.
+
+**D39. Labs teach four things:** transfer (applying patterns to a new problem), specs (a design a builder can build without guessing), measurement (proving requirements with numbers), and failure (seeing what breaks and whether the design contains it). Lab lab briefs give requirements with real numbers. *Gives up:* open-ended labs without pass lines.
+
+**D40. The lab design doc follows Google's design doc model, sized as a mini design doc** (1–3 pages for small labs, more for full ones): context and scope (the lab brief in the student's words) → goals and non-goals (requirements with numbers) → design (context diagram, containers diagram with why each exists, modules and high-level APIs, key flows, data storage, capacity math) → alternatives considered → failure handling and observability → measurement plan → results and reflection (after the build). No separate RFC or spec. The student writes and sketches it by hand; the builder may format it into Markdown and Mermaid verbatim. Diagrams follow C4's zoom levels (context, containers, components). *Gives up:* a separate implementation spec.
+
+**D41. Diagrams use C4 zoom levels:** context, containers, components (code level rarely). *Gives up:* free-form diagrams.
+
+**D42. During a lab, the student designs from their own understanding.** Allowed: their lesson records, official documentation, and articles explaining how things work. Not allowed: asking any AI, in the course or outside it, to design the lab or critique the design before grading. *Gives up:* AI help with the design, which is normal at work.
+
+**D43. Lab lab briefs are concrete about outcomes and silent about solutions.** A lab brief states what success looks like from the user's side, with numbers (throughput, latency percentiles, availability, limits), and never names components, technologies or design choices. Working out what the targets demand is the student's job. The rubric subagent decides how to judge the result and how to test each target, but adds no unstated requirements. The lab brief is written early in the lab prep lesson, from `.claude/skills/start-lesson/lab-brief-template.md`, into `units/NN-unit-title/lab.md`, which later collects the lab repo link, spec changes and the grade. *Gives up:* easier, more guided labs.
+
+**D44. The rubric subagent knows the student's scope.** It reads the roadmap up to the current lab and skims the lesson records, and expects only concepts taught so far. It grades three things: targets met, design decisions, and the design doc. It tags each rubric item core or edge, and describes a strong design without prescribing one solution. *Gives up:* rubrics that stretch beyond what's been taught.
+
+**D45. Revise when the core is wrong; discuss when the edges are.** Any missed core item (an unmet lab brief target not caused by the lab environment, a design that misses the hard part, a doc the builder can't build from without major design guesses) means revise. Only edge items missed means pass, and the teacher raises each miss as a question during grading; it's recorded, with no rebuild. The pass rule belongs to `grade-lab`; the subagent only tags. *Gives up:* a stricter bar that rebuilds for every miss.
+
+**D46. The lab template lives in the course repo, in `course/lab-template/`.** `create-lab` copies it into a new, separate lab repo and renames `builder-CLAUDE.md` to `CLAUDE.md`. Inside the course repo the builder's instructions aren't named `CLAUDE.md`, so they never load into teacher or subagent sessions. Each lab repo keeps the snapshot it was created from. *Gives up:* a GitHub template repo.
+
+**D47. Rubrics go public after grading.** `sealed/` is gitignored so a rubric stays out of the public repo and its history until grading. `grade-lab` moves the rubric to `units/NN-unit-title/rubric.md`, where it's committed when the grading lesson wraps up. *Gives up:* nothing significant.
+
+**D48. The lab repo says how to run and verify it.** The lab template's `README.md` has "How to run" and "How to verify" sections, kept current by the builder from the measurement plan. Grading runs them exactly as written. *Gives up:* nothing significant.
+
+**D49. Grading runs the student's checks, then its own.** The teacher pins the lab repo's commit in `lab.md`, reproduces the student's results, then runs the rubric's tests. Large differences from the reported results are raised as questions, not automatic fails. The teacher's test scripts live in `units/NN-unit-title/grading/`, never in the lab repo. *Gives up:* nothing significant.
+
+**D50. The grading conversation works like a design review.** The teacher opens with questions about the misses ("what happens if…?") and lets the student reason about them first, core misses included. The full rubric, the misses list and the verdict (pass or revise) come at the end. *Gives up:* a quicker, direct grade.
+
+**D51. Grading is a lesson; the lab isn't.** The roadmap's last two lessons in a unit are lab prep, then grading. The lab itself happens in its own repo, with its progress in `lab.md`. Mid-lab questions are handled in a course session under the lab prep limits (`start-lesson`'s Lab questions section). The grading lesson runs `/grade-lab` once the student says the lab is done, and `/wrap-lesson` commits it. *Gives up:* nothing significant.
