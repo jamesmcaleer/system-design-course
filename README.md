@@ -6,7 +6,24 @@ A self-paced system design course, built and taught with Claude.
 
 **Not interview prep.** It's a long-term engineering skill; interview benefits are a side effect.
 
-**Status:** Unit 0, designing the course itself. The index and progress tracking come later.
+**Status:** Unit 0, designing the course itself. Unit 1 starts January 2027.
 
-- [Kickoff](course/kickoff.md): original goals and ideas
-- [Unit 0](units/00-unit-zero/): working documents, including the [checklist](units/00-unit-zero/checklist.md) and [draft decisions](units/00-unit-zero/draft-decisions.md)
+## How it works
+
+- **Units** cover one area of system design each. A unit is a series of lessons: an intro, concept lessons, often a walkthrough, then lab prep and grading.
+- **Lessons** are interactive sessions with Claude as the teacher, started with `/start-lesson` and closed with `/wrap-lesson`.
+- **Labs** happen in separate repos. The student writes a design doc, an AI builder implements it without filling design gaps, and the result is measured against the lab brief's targets. A sealed rubric grades it.
+
+## Where things are
+
+| Path | What's there |
+|---|---|
+| [course/roadmap.md](course/roadmap.md) | Every unit and lesson, with dates and status |
+| [course/kickoff.md](course/kickoff.md) | The course's original goals and ideas |
+| [course/decisions/](course/decisions/) | Final decisions (ADRs) |
+| [course/lab-template/](course/lab-template/) | What each new lab repo starts from: the builder's instructions, the design doc template |
+| [.claude/skills/](.claude/skills/) | The skills that run lessons and labs |
+| [CLAUDE.md](CLAUDE.md) | The teacher's instructions |
+| `units/NN-unit-title/` | Each unit's lesson records, diagrams, walkthrough, lab brief and rubric |
+| [notes/](notes/) | Ideas parked for later |
+| [units/00-unit-zero/](units/00-unit-zero/) | Unit 0 working documents: the [checklist](units/00-unit-zero/checklist.md), [draft decisions](units/00-unit-zero/draft-decisions.md), topic map, units draft |
