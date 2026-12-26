@@ -2,7 +2,7 @@
 
 A self-paced system design course, built and taught with Claude.
 
-**Why:** Code is increasingly written with AI agents. What matters more and more is understanding how code fits into and affects a system: recognizing architectures and patterns, knowing their tradeoffs, using the right terms, drawing the diagrams, and going from a problem to a design built from known patterns. This course builds that skill on purpose, with hands-on labs where results get measured.
+**Why:** Code is increasingly written with AI agents. What matters more and more is understanding how code fits into and affects a system: recognizing architectures and patterns, knowing their tradeoffs, using the right terms, drawing the diagrams, and going from a problem to a design built from known patterns. This course builds that skill on purpose, with hands-on labs where results get measured, before a job demands it and leaves no time to learn it properly.
 
 **Not interview prep.** It's a long-term engineering skill; interview benefits are a side effect.
 
@@ -19,7 +19,6 @@ A self-paced system design course, built and taught with Claude.
 | Path | What's there |
 |---|---|
 | [course/roadmap.md](course/roadmap.md) | Every unit and lesson, with dates and status |
-| [course/kickoff.md](course/kickoff.md) | The course's original goals and ideas |
 | [course/decisions/](course/decisions/) | Final decisions (ADRs) |
 | [course/lab-template/](course/lab-template/) | What each new lab repo starts from: the builder's instructions, the design doc template |
 | [.claude/skills/](.claude/skills/) | The skills that run lessons and labs |
