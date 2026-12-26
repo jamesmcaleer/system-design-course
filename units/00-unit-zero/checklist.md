@@ -34,7 +34,8 @@ Test material for the lab skills: `test-lab/lab.md` is a sample lab brief, and `
   - Parked: test whether Mermaid renders in the VS Code extension's chat.
 - [x] **Skills and the teacher's `CLAUDE.md`:** all six skills drafted (`start-lesson`, `check-understanding`, `wrap-lesson`, `seal-lab-rubric`, `create-lab`, `grade-lab`); `seal-lab-rubric` tested on a sample lab brief.
 - [ ] **Repo and persistence:** layout, lesson records, `lab.md` and templates decided (D30–D33, D43, D46–D48).
-  - Remaining: README progress (heatmap, completion indicator, Action vs. by hand). Missed planned dates show in the README with no other penalty. Aim for tamper-evident, not tamper-proof: base status on GitHub's server-side timestamps (like push times), not commit dates.
+  - Remaining: README progress (heatmap, completion indicator, Action vs. by hand).
+    - Idea for when the heatmap is built: show missed planned dates, and base status on GitHub's push timestamps rather than commit dates.
 - [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (D36–D43, D46, D48, D51). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
 - [x] **Grading:** rubric authoring (D44), pass rule (D45), public rubrics (D47), grading flow and conversation (D49, D50).
 - [ ] **Diagram style guide:** C4 zoom levels decided (D41). Remaining: colors, shapes, Mermaid vs. Excalidraw; shared with the lab template.
