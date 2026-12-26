@@ -26,7 +26,7 @@ Steps 1–7 were mocked; 8–9 were designed on paper. The wrap-up's format depe
 
 - Prepare all warm-up questions first; ask them one at a time.
 - Move to the next question only once the current one is answered or worked through.
-- At most 3 questions. (Limit not yet confirmed.)
+- At most 3 questions.
 
 ## Warm-up vs. understanding check
 
@@ -64,6 +64,5 @@ No skill. A drill is a move the teacher makes during the lesson, described in `s
 - **Scenario numbers must work with the solution.** Check them before presenting.
 - **Drills use only what's been taught, plus the current lesson.** The roadmap and logs say what that is.
 - **Credit specifically, correct plainly.** Name what was right in an attempt; fix wrong facts in a line.
-- **Hook forward and back:** mention briefly where an idea comes up again in another unit.
 - **Use real numbers and estimation** to test ideas.
 - **Diagrams:** the student reads the chat in a terminal, where Mermaid doesn't render. Quick sketches in chat use plain-text box-and-arrow diagrams. Diagrams worth keeping are written as Mermaid into a file in the unit folder **when they're created**, so the student can keep them open beside the chat. Only when needed. The wrap-up lists them in the lesson record.

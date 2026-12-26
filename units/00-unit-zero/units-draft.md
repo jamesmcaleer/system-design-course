@@ -11,28 +11,31 @@ Working plan, built backwards from [end-state.md](end-state.md) and the [topic m
 
 ## Estimated hours
 
+Lessons are listed in `course/roadmap.md`. Estimates per piece:
+
 | Piece | Estimate |
 |---|---|
-| Concept lesson (about 3 core topics) | 1.5–2 h |
-| Mention: a sentence or a quick drill inside a lesson, enough to know the term and where it sits on the map | about 5–10 min |
-| Small lab: short prep + lab + short grading | about 4 h |
-| Full lab: walkthrough (2) + prep (1) + lab (6) + grading (1) | about 10 h |
+| Intro lesson | about 1.25 h |
+| Concept lesson | about 1.75 h |
+| Mention: a sentence or a quick drill inside a lesson | about 5–10 min |
+| Walkthrough | about 2.5 h |
+| Lab prep | about 1.25 h |
+| Small lab / full lab (the student's time in the lab repo) | about 3.5 h / about 6 h |
+| Grading | about 1 h |
 
-| Unit | Core | Mention | Concept lessons | Lab | Est. hours |
-|---|---|---|---|---|---|
-| 1 Anatomy of a system | 10 | 4 | 3 | small | ~10 |
-| 2 The server | 8 | 6 | 3 | full | ~16 |
-| 3 The database | 9 | 6 | 3 | small | ~10 |
-| 4 Scaling the stateless tier | 9 | 5 | 3 | full | ~16 |
-| 5 Scaling the data | 5 | 4 | 2 | small | ~8 |
-| 6 Correctness and async | 12 | 8 | 4 | full | ~18 |
-| 7 Surviving production | 9 | 8 | 4 | small | ~12 |
-| Capstone | 1 | 2 | 1 | project | ~15 |
-| **Total** | | | | | **~109** |
+| Unit | Lessons | Lab | Est. hours |
+|---|---|---|---|
+| 1 Anatomy of a system | intro, 3 concept, walkthrough | small | ~15 |
+| 2 The server | intro, 4 concept, walkthrough | full | ~19 |
+| 3 The database | intro, 4 concept | small | ~14 |
+| 4 Scaling the stateless tier | intro, 4 concept, walkthrough | full | ~19 |
+| 5 Scaling the data | intro, 2 concept | small | ~10 |
+| 6 Correctness and async | intro, 4 concept, walkthrough | full | ~19 |
+| 7 Surviving production | intro, 4 concept | small | ~14 |
+| Capstone | 1 concept | full size | ~14 |
+| **Total** | | | **~125** |
 
-In unit 1, design docs, load testing and the reverse proxy are taught through the lab, so the concept lessons carry about 7 core topics.
-
-**Fit:** about 95–110 h of work against 95–108 h available. It works at 7–8 hours a week with little slack, so units 1, 3 and 5 being lighter matters. Unit 5 is the lightest and falls near April, around nationals.
+**Fit:** about 125 h at these estimates, against 95–108 h available. If concept lessons average closer to 1 h, the total drops to about 105 h. The plan is to follow the roadmap as written and recalibrate.
 
 **Calibrate after units 1 and 2:** compare actual hours to these estimates and adjust.
 
