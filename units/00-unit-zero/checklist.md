@@ -11,29 +11,16 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
 
 ## To do
 
-- [ ] **Lesson design:** mostly done (D27–D29, [lesson-design.md](lesson-design.md)).
-  - Is a check for understanding needed in lab prep?
-  - Test whether Mermaid renders in the VS Code extension's chat.
-- [ ] **Skills and the teacher's `CLAUDE.md`:** lesson skills (`start-lesson`, `check-understanding`, `wrap-lesson`) and the teacher's `CLAUDE.md` drafted.
-  - Remaining: lab skills (`seal-lab-rubric`, `create-lab`, `grade-lab`), with the labs item.
-- [ ] **Repo and persistence:** layout and lesson records decided (D30–D32).
-  - Remaining: what `lab.md` holds (with the labs item).
-  - Templates: design doc and lab README. Model them on real-world examples first.
-  - README progress: heatmap, completion indicator, Action vs. by hand.
-- [ ] **Labs**
-  - Fill in `start-lesson`'s lab prep, lab and grading sections.
-  - Deliverable decided: the design doc (D40), plus the built system and its results.
-  - Lab template lives in `course/lab-template/` (D46): `builder-CLAUDE.md`, `design-doc.md`, `notes/`.
-  - How lab notes flow back to the teacher.
-  - Simulated vs. real scale.
-- [ ] **Grading**
-  - Pass rule decided (D45). Remaining: what `grade-lab` writes and where.
-  - Rubric authoring rules and format drafted in `seal-lab-rubric/subagent.md` (D44).
+- [x] **Lesson design:** D27–D29, [lesson-design.md](lesson-design.md). Lab prep ends with the normal understanding check.
+  - Parked: test whether Mermaid renders in the VS Code extension's chat.
+- [x] **Skills and the teacher's `CLAUDE.md`:** all six skills drafted (`start-lesson`, `check-understanding`, `wrap-lesson`, `seal-lab-rubric`, `create-lab`, `grade-lab`); `seal-lab-rubric` tested on a sample lab brief.
+- [ ] **Repo and persistence:** layout, lesson records, `lab.md` and templates decided (D30–D33, D43, D46–D48).
+  - Remaining: README progress (heatmap, completion indicator, Action vs. by hand).
+- [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (D36–D43, D46, D48, D51). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
+- [x] **Grading:** rubric authoring (D44), pass rule (D45), public rubrics (D47), grading flow and conversation (D49, D50).
 - [ ] **Diagram style guide:** C4 zoom levels decided (D41). Remaining: colors, shapes, Mermaid vs. Excalidraw; shared with the lab template.
 - [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (D40); C4 for diagrams (D41); planning and doc-to-code walkthroughs done.
-- [ ] **Roadmap:** the lessons inside each unit, with dates.
-  - Plan around the OS class's syllabus: don't re-teach OS internals, connect them to the system level.
-  - Capstone scope.
+- [x] **Roadmap:** all 7 units and the capstone planned in `course/roadmap.md`, with dates and breaks (D53, D54). Recalibrate after units 1–2.
 - [ ] **Docker hello world**
 - [ ] **Wrap up Unit 0:** turn settled draft decisions into ADRs, write the README index, remove the Unit 0 notice from `CLAUDE.md`.
   - After ending the Unit 0 session, move the course into `sd101/` (a plain folder, not a git repo) next to a `labs/` folder, and rename the Claude Code project folder so memories carry over:
@@ -45,4 +32,5 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
        ~/.claude/projects/-Users-jmac-Programming-School-2027-Spring-sd101-system-design-course
     ```
     Never put a `CLAUDE.md` in `sd101/`.
+  - Make the repo usable by anyone: a public-facing README with prerequisites (including basic operating systems concepts), and personal details kept minimal.
   - Have a fresh subagent review the whole repo (skills, `CLAUDE.md` files, Markdown): find conflicts and contradictions, check everything serves the course's goal, and see whether it can state that goal on its own.

@@ -26,7 +26,7 @@ Working plan, built backwards from [end-state.md](end-state.md) and the [topic m
 | 4 Scaling the stateless tier | 9 | 5 | 3 | full | ~16 |
 | 5 Scaling the data | 5 | 4 | 2 | small | ~8 |
 | 6 Correctness and async | 12 | 8 | 4 | full | ~18 |
-| 7 Surviving production | 9 | 8 | 3 | full | ~16 |
+| 7 Surviving production | 9 | 8 | 4 | small | ~12 |
 | Capstone | 1 | 2 | 1 | project | ~15 |
 | **Total** | | | | | **~109** |
 
@@ -40,8 +40,9 @@ In unit 1, design docs, load testing and the reverse proxy are taught through th
 
 Lab size fits its purpose (D24). Lab time goes into the design doc, diagrams, directing the builder, reading code, and measuring, not writing code. Log how long the baseline system takes to stand up in each lab; it should shrink.
 
-- **Small (U1, U3, U5):** one question answered by measuring. No separate walkthrough; the concept lessons' drills prepare for it.
-- **Full (U2, U4, U6, U7):** the whole sequence: walkthrough → lab prep → lab → grading.
+- **Small (U1, U3, U5, U7):** one question answered by measuring. No separate walkthrough; the concept lessons' drills prepare for it.
+- **Full (U2, U4, U6):** the whole sequence: walkthrough → lab prep → lab → grading.
+- **Capstone:** a full-size lab with no walkthrough; it draws on everything before it.
 
 ## Units
 

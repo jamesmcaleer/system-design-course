@@ -60,7 +60,7 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 
 **D23. Phase sequence:** see the whole system → one server, deep → scale it out (midpoint) → make it correct and decoupled → make it survive and operate → capstone. Phases aren't units; a phase can become one or more units. *Gives up:* topic-by-topic (textbook) order.
 
-**D24. Lab size fits its purpose.** Small labs (U1, U3, U5) answer one question by measuring: no separate walkthrough (the concept lessons' drills cover it), short lab prep and grading. Full labs (U2, U4, U6, U7) use the whole walkthrough → prep → lab → grading sequence. Lab work is design, diagrams, directing the builder, reading code and measuring, not writing code. *Gives up:* uniform labs, and a walkthrough before small labs.
+**D24. Lab size fits its purpose.** Small labs (U1, U3, U5, U7) answer one question by measuring: no separate walkthrough (the concept lessons' drills cover it), short lab prep and grading. Full labs (U2, U4, U6) use the whole walkthrough → prep → lab → grading sequence. Lab work is design, diagrams, directing the builder, reading code and measuring, not writing code. *Gives up:* uniform labs, and a walkthrough before small labs.
 
 **D25. Seven units plus a capstone, with topics split into core, mention and later.** Correctness and async are merged into one unit with a shared lab. See [units-draft.md](units-draft.md). Plan to follow it, and revisit only after comparing the real hours from units 1–2. *Gives up:* covering every topic in depth, and separate units for correctness and async.
 
@@ -121,3 +121,9 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 **D50. The grading conversation works like a design review.** The teacher opens with questions about the misses ("what happens if…?") and lets the student reason about them first, core misses included. The full rubric, the misses list and the verdict (pass or revise) come at the end. *Gives up:* a quicker, direct grade.
 
 **D51. Grading is a lesson; the lab isn't.** The roadmap's last two lessons in a unit are lab prep, then grading. The lab itself happens in its own repo, with its progress in `lab.md`. Mid-lab questions are handled in a course session under the lab prep limits (`start-lesson`'s Lab questions section). The grading lesson runs `/grade-lab` once the student says the lab is done, and `/wrap-lesson` commits it. *Gives up:* nothing significant.
+
+**D52. The finished course should be usable by anyone.** Keep personal details out of permanent course files, and state prerequisites publicly, including basic operating systems concepts, which lessons connect to rather than re-teach. *Gives up:* some personalization in the permanent files.
+
+**D53. Unit 1 gets a walkthrough even though its lab is small.** The first lab is also the first time through the whole process (design doc, builder, Docker, load testing), so the teacher models it end to end first. *Gives up:* about 2 hours.
+
+**D54. Unit 7's lab is small; the capstone is the full one.** Two full labs back to back would repeat each other. Unit 7's lab targets its new skill (contain a failure, find it with tracing) without a walkthrough; the capstone brings everything together and gets the freed time. *Gives up:* a full production-failure lab.
