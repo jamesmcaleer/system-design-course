@@ -39,6 +39,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 - `course/banner/banner.py`: draws the README banner from the roadmap and lesson records. Add a palette name to switch colors; the names are in the script. Never edit `banner.svg` by hand.
 - `course/lab-template/`: copied into each new lab repo by `create-lab`. Its `design-doc.md` and `diagram-style.md` are for lessons too.
 - `notes/`: ideas to park and come back to, one file per topic.
-- `course/decisions/`: ADRs. Never edit one; supersede it with a new one.
+- `course/decisions/`: ADRs, written from `0000-template.md`. Never edit one, except to update its status; supersede it with a new one.
+- Keep the course usable by anyone: no personal details in permanent course files.
 - `sealed/` and `private/` are gitignored. Never commit them. Open `sealed/` only during `grade-lab`.
-- Unit 0 working documents live in `units/00-unit-zero/`. Draft decisions stay in `units/00-unit-zero/draft-decisions.md` until final.
+- Unit 0 working documents live in `units/00-unit-zero/`.

@@ -34,7 +34,7 @@ status: partial       # done | partial
 
 ## Case studies
 
-- Cassandra and RocksDB keep a Bloom filter per data file so reads skip files that can't contain a key. **Mentioned from memory, no source.** In a real lesson this needs a checked link (D28).
+- Cassandra and RocksDB keep a Bloom filter per data file so reads skip files that can't contain a key. **Mentioned from memory, no source.** In a real lesson this needs a checked link.
 
 ## Diagrams
 

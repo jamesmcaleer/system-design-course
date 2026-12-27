@@ -13,6 +13,7 @@ Built in Unit 0 from the [units draft](../units/00-unit-zero/units-draft.md).
 - A lesson's record is `units/NN-unit-title/lessons/MM-lesson-title.md`, from its number and title in kebab case.
 - A sub-point prefixed `mention:` is minor. Give it a sentence or a quick drill after the lesson's main topics; it isn't the lesson's focus.
 - A `lab prep` lesson has a `Lab idea:` sub-point, expanded into the lab brief.
+- Lessons can be split or merged as the course goes. Update the list here, and keep the numbers of finished lessons.
 - Don't add sub-points when a lesson covers more than planned. Extra detail goes in the lesson record.
 - The lab itself happens in its own repo and isn't listed. Its progress lives in the unit's `lab.md`. After `lab prep`, the next lesson is `grading`.
 
@@ -197,4 +198,5 @@ Planned: Apr 26 – May 6 · Lab: full
    - mention: modular monoliths, service boundaries
 2. **Lab prep: capstone** · lab prep · todo
    - Lab idea: a new problem, designed end to end from everything in the course
+   - Keep ADRs in the capstone repo, using the [ADR template](decisions/0000-template.md)
 3. **Grading** · grading · todo

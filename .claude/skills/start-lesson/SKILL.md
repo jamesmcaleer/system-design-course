@@ -45,6 +45,7 @@ The steps below are guidance. Use judgment: skip or reorder steps that don't fit
 - From Unit 2 on, include one target the current unit's pattern doesn't solve: it needs something from an earlier unit, or is simple enough that adding the pattern is a mistake. Don't mark it in the brief or tell the student which one it is.
 - Never help with the design. Only clear up ambiguities in the lab brief and act as a sounding board when the student is confused about a concept.
 - When the lab brief is final, use `seal-lab-rubric`, then `create-lab`.
+- When the lab starts, remind the student of its rule: no AI, in the course or outside it, may design the lab or critique the design before grading. Lesson records, official documentation and articles are fine.
 - This lesson stays open while the student does the lab. They run `/wrap-lesson` when the lab is done.
 - If `lab.md` already has a lab repo link, the lab is in progress. Resume; don't start over.
 

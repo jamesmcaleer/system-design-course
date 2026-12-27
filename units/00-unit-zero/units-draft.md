@@ -41,9 +41,9 @@ Lessons are listed in `course/roadmap.md`. Estimates per piece:
 
 ## Labs
 
-Lab size fits its purpose (D24). Lab time goes into the design doc, diagrams, directing the builder, reading code, and measuring, not writing code. Log how long the baseline system takes to stand up in each lab; it should shrink.
+Lab size fits its purpose (ADR 2). Lab time goes into the design doc, diagrams, directing the builder, reading code, and measuring, not writing code. Log how long the baseline system takes to stand up in each lab; it should shrink.
 
-- **Small (U1, U3, U5, U7):** one question answered by measuring. No separate walkthrough, except in Unit 1 (D53); the concept lessons' drills prepare for it.
+- **Small (U1, U3, U5, U7):** one question answered by measuring. No separate walkthrough, except in Unit 1 (ADR 2); the concept lessons' drills prepare for it.
 - **Full (U2, U4, U6):** the whole sequence: walkthrough → lab prep → lab → grading.
 - **Capstone:** a full-size lab with no walkthrough; it draws on everything before it.
 
