@@ -29,4 +29,4 @@ A self-paced system design course. This repo is built for an AI agent to teach i
 | [CLAUDE.md](CLAUDE.md) | The teacher's instructions |
 | `units/NN-unit-title/` | Each unit's lesson records, diagrams, walkthrough, lab brief and rubric |
 | [notes/](notes/) | Ideas parked for later |
-| [units/00-unit-zero/](units/00-unit-zero/) | Unit 0 working documents: the [checklist](units/00-unit-zero/checklist.md), topic map, units draft |
+| [units/00-unit-zero/](units/00-unit-zero/) | Unit 0 working documents: the [checklist](units/00-unit-zero/checklist.md), [topic map](units/00-unit-zero/topic-map.md) and test diagrams |

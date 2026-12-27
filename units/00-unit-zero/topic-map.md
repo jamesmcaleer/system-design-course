@@ -1,11 +1,21 @@
-# Topic map (temporary, Unit 0 only)
+# Topic map
 
-Maps unknown unknowns into known unknowns. It feeds the roadmap and is not part of the permanent course structure. Sections marked *(adjacent)* sit next to system design rather than at its core.
+Every topic considered for the course, with how familiar the student was with it before Unit 1. Sections marked *(adjacent)* sit next to system design rather than at its core.
 
-**Rating:** never heard of it · heard the word · could explain it · could use it
-Ratings measure familiarity, not mastery. "Could use it" means "have used it," not "confident doing it alone." No topic is skipped or rushed because of its rating.
-**Verdict:** **core** (taught properly in unit N) · **mention** (a sentence or a drill in unit N, so the word and its place on the map are known) · **later** (not covered; learn it when it comes up). Units are in [units-draft.md](units-draft.md).
-**★** priority
+**Rating:** how familiar the topic was. It measures familiarity, not mastery. No topic is skipped or rushed because of its rating.
+
+- **never heard:** never heard of it
+- **heard the word**
+- **could explain it**
+- **could use it:** has used it before, but may not be confident doing it alone
+
+**Verdict:** how the course covers the topic. Units are in the [roadmap](../../course/roadmap.md).
+
+- **core:** taught properly in unit N
+- **mention:** a sentence or a drill in unit N, so the word and its place on the map are known
+- **later:** not covered; learn it when it comes up
+
+**★** marks a priority.
 
 **Themes across every area:** knowing what something is for isn't the goal.
 1. **In the system:** how each topic works inside a real system, and how it would actually be implemented.
@@ -140,8 +150,6 @@ Ratings measure familiarity, not mastery. "Could use it" means "have used it," n
 | Idempotency | Making repeated requests safe (paying twice is bad) | could explain it | U6 core |
 | Delivery semantics | At-most-once, at-least-once, "exactly-once" | never heard | U6 core |
 
-**Area 8 notes:** All new except idempotency, which was explained correctly unprompted: a unique ID on a payment request so repeats don't charge twice (the idempotency key pattern).
-
 ## 9. Asynchronous processing and messaging
 
 | Topic | What it is | Rating | Verdict |
@@ -227,5 +235,3 @@ Ratings measure familiarity, not mastery. "Could use it" means "have used it," n
 | Ledgers and money movement | Double-entry bookkeeping and correctness for financial systems | never heard | U6 mention |
 | ML and LLM serving | Serving models: batching, GPUs, caching, latency | never heard | later |
 | Client-side system design | Offline sync and conflict handling for mobile and web clients | heard the word | later |
-
-**Area 14 notes:** Knows UUIDs, not Snowflake IDs. Everything else is new.

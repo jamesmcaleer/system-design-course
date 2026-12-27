@@ -10,17 +10,17 @@ Start by reading this checklist and the ADRs in `course/decisions/`. Next: wrap 
 
 - [x] **Topic map:** every topic rated and tagged core, mention, or later. See [topic-map.md](topic-map.md).
 - [x] **End state:** what the student can do by the end. See [course/end-state.md](../../course/end-state.md).
-- [x] **Units draft:** 7 units plus a capstone, with hours and lab sizes. See [units-draft.md](units-draft.md).
+- [x] **Units draft:** 7 units plus a capstone, with hours and lab sizes. Now in [course/roadmap.md](../../course/roadmap.md).
 - [x] **Textbook decision:** not used (ADR 1).
 
 ## To do
 
-- [x] **Lesson design:** ADR 3, [lesson-design.md](lesson-design.md). Lab prep ends with the normal understanding check.
+- [x] **Lesson design:** ADR 3 and `start-lesson`. Lab prep ends with the normal understanding check.
   - Parked: test whether Mermaid renders in the VS Code extension's chat.
 - [x] **Skills and the teacher's `CLAUDE.md`:** all six skills drafted (`start-lesson`, `check-understanding`, `wrap-lesson`, `seal-lab-rubric`, `create-lab`, `grade-lab`); `seal-lab-rubric` tested on a sample lab brief.
 - [x] **Repo and persistence:** layout, lesson records, `lab.md` and templates decided (ADRs 4, 7, 8, 13). README progress is a banner drawn by `course/banner/banner.py`, refreshed by `wrap-lesson`; no heatmap, no Action.
 - [x] **Labs that test choosing a pattern:** one target per lab that the unit's pattern doesn't solve, from Unit 2 on (ADR 8).
-- [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (ADRs 2, 7–12). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
+- [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (ADRs 2, 7–12). Laptop-scale numbers with capped containers.
 - [x] **Rubric rework:** targets met/missed plus five skills rated 1–4 and the pass rule (ADR 14), levels in [course/grading-scale.md](../../course/grading-scale.md), and a baseline run to account for noisy Docker timings.
 - [x] **Test `seal-lab-rubric`:** three runs on a throwaway brief. It now checks the brief for problems before writing, and lists only 3–5 behaviors under skill 4.
 - [x] **Grading:** rubric authoring and public rubrics (ADR 13), pass rule (ADR 14), grading flow and conversation (`grade-lab`).
@@ -35,27 +35,10 @@ In order, once everything above is done:
 
 - [x] **Clean up draft decisions:** replaced by the ADRs and deleted.
 - [x] **Write the ADRs:** 14 ADRs and a template in [course/decisions/](../../course/decisions/).
-- [ ] **Move rules that live only in Unit 0 files** to a permanent place: predict a case study before the reveal (`lesson-design.md`), lab environment notes.
-- [ ] **Clean up `units/00-unit-zero/`:** decide what to keep, archive or delete. Fix links to it from the README and roadmap.
+- [x] **Move rules that live only in Unit 0 files** to a permanent place: how to present case studies, testable lab targets and Toxiproxy are now in `start-lesson`.
+- [x] **Clean up `units/00-unit-zero/`:** kept this checklist, the topic map and the test diagrams. Tasks for later in the course moved to `notes/`.
 - [ ] **Finish the README** so anyone can use the repo: prerequisites (including basic operating systems concepts), how to start, personal details kept minimal.
 - [ ] **Dry-run the skills:** start, check and wrap a throwaway lesson, then undo it.
 - [ ] **Fresh review of the whole repo** by a subagent: conflicts, contradictions, whether everything serves the goals.
+  - Check that every skill or process that creates or edits a document has a valid template, and that its instructions say where to find it.
 - [ ] **Remove the Unit 0 notice** from `CLAUDE.md`, and update the README status.
-
-## Before Unit 1's grading lesson
-
-- [ ] **Test `grade-lab`** on a throwaway build.
-  - Ready: the brief `private/test-lab/lab.md` and its rubric `sealed/lab-test-rubric.md` (both local only).
-  - Claude builds a small version of the lab in `../labs/`, from the lab template: design doc, code, "How to run", "How to verify", baseline run and results.
-  - Plant a few mistakes, and give the student the list before grading. Keep it out of the repo and the build, so the grading session can't read it. Include a missed target, a weak justification in the design doc, and a reported result that doesn't match the tests.
-  - Link the build under "Lab repo" in the brief. Run `grade-lab` in a fresh session that isn't told about the mistakes, pointing it to the test paths.
-  - Check that it finds the mistakes, gives sensible ratings, applies the pass rule, and doesn't show the verdict early.
-  - Fix the skill if needed, then delete the build, brief and rubric.
-
-## After Unit 2
-
-- [ ] Compare logged hours to the estimates and re-plan the remaining units. Candidate: merge Unit 4's lessons 4 and 5.
-
-## Before the capstone
-
-- [ ] Design it as a project, not a unit: less structure, and the student sets up the repo and resources. Decide what the skills and roadmap need for that.

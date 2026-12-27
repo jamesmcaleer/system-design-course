@@ -1,10 +1,8 @@
 # Roadmap
 
-Built in Unit 0 from the [units draft](../units/00-unit-zero/units-draft.md).
-
 ## Format
 
-- One section per unit: `## Unit N: Title`, then a line `Planned: <start> – <end> · Lab: small|full`.
+- One section per unit: `## Unit N: Title`, then a line `Planned: <start> – <end> · Lab: small|full · Estimate: <N> hours`. The estimate covers the whole unit, including the lab.
 - Planned dates are per unit and can change. Revisit them after units 1 and 2.
 - A `## Break` section marks time off, with its dates. A unit's planned dates can span a break.
 - Lessons are a numbered list: `N. **Title** · type · status`, with sub-points as needed.
@@ -18,7 +16,7 @@ Built in Unit 0 from the [units draft](../units/00-unit-zero/units-draft.md).
 - The lab itself happens in its own repo and isn't listed. Its progress lives in the unit's `lab.md`. After `lab prep`, the next lesson is `grading`.
 
 ## Unit 1: Anatomy of a system
-Planned: Jan 19 – Jan 30 · Lab: small
+Planned: Jan 19 – Jan 30 · Lab: small · Estimate: 15 hours
 
 1. **The whole system at low resolution** · intro · todo
 2. **Life of a request** · concept · todo
@@ -39,9 +37,10 @@ Planned: Jan 19 – Jan 30 · Lab: small
 6. **Lab prep: a complete system and its breaking point** · lab prep · todo
    - Lab idea: build a complete basic system; find the load where p99 breaks, and the bottleneck that caused it
 7. **Grading** · grading · todo
+   - Before this lesson, follow the steps in [notes/test-grade-lab.md](../notes/test-grade-lab.md)
 
 ## Unit 2: The server
-Planned: Jan 31 – Feb 14 · Lab: full
+Planned: Jan 31 – Feb 14 · Lab: full · Estimate: 19 hours
 
 1. **What a server does all day** · intro · todo
 2. **Designing APIs** · concept · todo
@@ -66,9 +65,10 @@ Planned: Jan 31 – Feb 14 · Lab: full
 8. **Grading** · grading · todo
 
 ## Unit 3: The database
-Planned: Feb 15 – Feb 25 · Lab: small
+Planned: Feb 15 – Feb 25 · Lab: small · Estimate: 14 hours
 
 1. **Where the data lives** · intro · todo
+   - Before this lesson, follow the steps in [notes/re-plan-after-unit-2.md](../notes/re-plan-after-unit-2.md)
 2. **Relational databases and SQL** · concept · todo
    - Tables, keys and relationships
    - Writing queries: filtering, joins, aggregation
@@ -90,7 +90,7 @@ Planned: Feb 15 – Feb 25 · Lab: small
 7. **Grading** · grading · todo
 
 ## Unit 4: Scaling the stateless tier
-Planned: Feb 26 – Mar 20 · Lab: full
+Planned: Feb 26 – Mar 20 · Lab: full · Estimate: 19 hours
 
 1. **When one server isn't enough** · intro · todo
 2. **Load balancing** · concept · todo
@@ -119,7 +119,7 @@ Planned: Feb 26 – Mar 20 · Lab: full
 Mar 6 – Mar 14
 
 ## Unit 5: Scaling the data
-Planned: Mar 21 – Mar 28 · Lab: small
+Planned: Mar 21 – Mar 28 · Lab: small · Estimate: 10 hours
 
 1. **When one database isn't enough** · intro · todo
 2. **Replication** · concept · todo
@@ -138,7 +138,7 @@ Planned: Mar 21 – Mar 28 · Lab: small
 Mar 29 – Apr 4
 
 ## Unit 6: Correctness and async
-Planned: Apr 5 – Apr 18 · Lab: full
+Planned: Apr 5 – Apr 18 · Lab: full · Estimate: 19 hours
 
 1. **When parts fail independently** · intro · todo
 2. **Failure and consistency** · concept · todo
@@ -166,7 +166,7 @@ Planned: Apr 5 – Apr 18 · Lab: full
 8. **Grading** · grading · todo
 
 ## Unit 7: Surviving production
-Planned: Apr 19 – Apr 25 · Lab: small
+Planned: Apr 19 – Apr 25 · Lab: small · Estimate: 14 hours
 
 1. **What goes wrong in production** · intro · todo
 2. **Failing gracefully** · concept · todo
@@ -191,9 +191,10 @@ Planned: Apr 19 – Apr 25 · Lab: small
 7. **Grading** · grading · todo
 
 ## Capstone
-Planned: Apr 26 – May 6 · Lab: full
+Planned: Apr 26 – May 6 · Lab: full · Estimate: 14 hours
 
 1. **Monoliths and microservices** · concept · todo
+   - Before this lesson, read [notes/capstone-as-a-project.md](../notes/capstone-as-a-project.md) and decide how to run the capstone
    - Monolith vs. microservices
    - mention: modular monoliths, service boundaries
 2. **Lab prep: capstone** · lab prep · todo

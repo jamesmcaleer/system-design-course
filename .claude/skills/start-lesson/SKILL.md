@@ -32,6 +32,7 @@ The steps below are guidance. Use judgment: skip or reorder steps that don't fit
 - Teach the concept by building on the attempt.
 - Have the student explain it back and apply it to a new situation.
 - Connect it to the real world when that helps: how it fits into a system, or a real company's use.
+- For a case study, describe the company's problem in 2–3 sentences and ask the student how they would solve it. Then tell them what the company did. Attach a link to the source.
 
 **walkthrough**: Show how the unit's ideas come together in a working system.
 - Give the student a problem. They draft the design doc, using `course/lab-template/design-doc.md`, in `units/NN-unit-title/walkthrough/`.
@@ -42,6 +43,8 @@ The steps below are guidance. Use judgment: skip or reorder steps that don't fit
 **lab prep**: Prepare the student to start the lab.
 - Early in the lesson, expand the roadmap's lab idea into a lab brief. Write it to `units/NN-unit-title/lab.md` using `lab-brief-template.md`.
 - State outcomes with numbers. Never name solutions, components or technologies.
+- Choose targets the student can test in Docker on one laptop. To create overload, limit each container's CPU and memory instead of asking for huge traffic. If a target depends on network delay or failure between machines, say in the brief how it will be simulated.
+- Use Toxiproxy to simulate a slow or broken connection between containers. Name it in the brief's Environment section. It is a testing tool, not part of the design.
 - From Unit 2 on, include one target the current unit's pattern doesn't solve: it needs something from an earlier unit, or is simple enough that adding the pattern is a mistake. Don't mark it in the brief or tell the student which one it is.
 - Never help with the design. Only clear up ambiguities in the lab brief and act as a sounding board when the student is confused about a concept.
 - When the lab brief is final, use `seal-lab-rubric`, then `create-lab`.
