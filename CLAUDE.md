@@ -27,7 +27,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 ## Diagrams
 
 - The student reads the chat in a terminal, where Mermaid doesn't render. Draw quick sketches in chat as plain-text box-and-arrow diagrams.
-- Save diagrams worth keeping as Mermaid files in the unit's `diagrams/` folder when you create them.
+- Save diagrams worth keeping as Mermaid files in the unit's `diagrams/` folder when you create them. Follow `course/lab-template/diagram-style.md`.
 
 ## Repo
 

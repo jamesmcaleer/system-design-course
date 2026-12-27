@@ -27,7 +27,7 @@ Start by reading this checklist and `draft-decisions.md`. Suggested order: diagr
 - [x] **Test `seal-lab-rubric`:** three runs on a throwaway brief. It now checks the brief for problems before writing, and lists only 3–5 behaviors under skill 4.
 - [ ] **Test `grade-lab`** on a throwaway build, after the Docker hello world. The brief is `private/test-lab/lab.md` and its rubric is `sealed/lab-test-rubric.md` (both local only).
 - [x] **Grading:** rubric authoring (D44), pass rule (D57), public rubrics (D47), grading flow and conversation (D49, D50).
-- [ ] **Diagram style guide:** C4 zoom levels (D41) and sketch-to-Mermaid flow (D59) decided. Remaining: pick a palette from [diagram-palettes.md](diagram-palettes.md) (readable on dark and white backgrounds), then shapes and arrows. Share it with the lab template.
+- [ ] **Diagram style guide:** C4 zoom levels (D41) and sketch-to-Mermaid flow (D59) decided. The guide is [diagram-style.md](../../course/lab-template/diagram-style.md), so every lab repo gets a copy. It uses palette B for now. Remaining: final pick from [diagram-palettes.md](diagram-palettes.md), then shapes and arrows.
 - [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (D40); C4 for diagrams (D41); planning and doc-to-code walkthroughs done.
 - [x] **Roadmap:** all 7 units and the capstone planned in `course/roadmap.md`, with dates and breaks (D53, D54). Recalibrate after units 1–2.
 - [ ] **Docker hello world**

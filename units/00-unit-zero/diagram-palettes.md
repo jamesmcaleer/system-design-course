@@ -1,6 +1,9 @@
 # Diagram palette samples
 
-The same diagram in three palettes. Preview this file in VS Code in dark and light themes. Delete it once a palette is chosen.
+The same diagram in six styles. Compare them in dark and light mode. Delete this file once one is chosen.
+
+- **A–C** set every box color, so boxes look the same in both modes.
+- **D–F** let some or all of the colors follow the page's mode.
 
 ## A. Dark boxes, bright borders
 
@@ -81,4 +84,79 @@ flowchart LR
   classDef store fill:#1a7f37,stroke:#56d364,color:#ffffff,stroke-width:2px
   classDef async fill:#9a6700,stroke:#e3b341,color:#ffffff,stroke-width:2px
   classDef external fill:#a0408a,stroke:#e79bd6,color:#ffffff,stroke-width:2px
+```
+
+## D. Mermaid defaults, no colors
+
+```mermaid
+flowchart LR
+  customer(["Customer"])
+  lb["Load balancer"]
+  api["API server"]
+  cache[("Cache")]
+  db[("Database")]
+  queue[["Order queue"]]
+  worker["Worker"]
+  pay["Payment provider (external)"]
+  customer -->|HTTPS| lb
+  lb --> api
+  api -->|read first| cache
+  api -->|on a miss| db
+  api -.->|order placed| queue
+  queue -.-> worker
+  worker -->|charge| pay
+```
+
+## E. Defaults with colored borders
+
+```mermaid
+flowchart LR
+  customer(["Customer"]):::person
+  lb["Load balancer"]:::service
+  api["API server"]:::service
+  cache[("Cache")]:::store
+  db[("Database")]:::store
+  queue[["Order queue"]]:::async
+  worker["Worker"]:::service
+  pay["Payment provider"]:::external
+  customer -->|HTTPS| lb
+  lb --> api
+  api -->|read first| cache
+  api -->|on a miss| db
+  api -.->|order placed| queue
+  queue -.-> worker
+  worker -->|charge| pay
+
+  classDef person stroke:#7d8590,stroke-width:3px
+  classDef service stroke:#2f81f7,stroke-width:3px
+  classDef store stroke:#2da044,stroke-width:3px
+  classDef async stroke:#bf8700,stroke-width:3px
+  classDef external stroke:#bf4bc0,stroke-width:3px
+```
+
+## F. Colored borders with a see-through tint
+
+```mermaid
+flowchart LR
+  customer(["Customer"]):::person
+  lb["Load balancer"]:::service
+  api["API server"]:::service
+  cache[("Cache")]:::store
+  db[("Database")]:::store
+  queue[["Order queue"]]:::async
+  worker["Worker"]:::service
+  pay["Payment provider"]:::external
+  customer -->|HTTPS| lb
+  lb --> api
+  api -->|read first| cache
+  api -->|on a miss| db
+  api -.->|order placed| queue
+  queue -.-> worker
+  worker -->|charge| pay
+
+  classDef person fill:#7d859033,stroke:#7d8590,stroke-width:2px
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px
+  classDef store fill:#2da04433,stroke:#2da044,stroke-width:2px
+  classDef async fill:#bf870033,stroke:#bf8700,stroke-width:2px
+  classDef external fill:#bf4bc033,stroke:#bf4bc0,stroke-width:2px
 ```
