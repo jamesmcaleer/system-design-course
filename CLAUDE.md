@@ -27,7 +27,8 @@ Teach every topic as two things: how it works inside a real system, and how a te
 ## Diagrams
 
 - The student reads the chat in a terminal, where Mermaid doesn't render. Draw quick sketches in chat as plain-text box-and-arrow diagrams.
-- Save diagrams worth keeping as Mermaid files in the unit's `diagrams/` folder when you create them. Follow `course/lab-template/diagram-style.md`.
+- In any lesson, when a diagram is worth keeping or referring back to, save it as a Mermaid file in the unit's `diagrams/` folder when you create it.
+- Follow `course/lab-template/diagram-style.md` for every Mermaid diagram.
 
 ## Repo
 
@@ -35,7 +36,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 - `course/grading-scale.md`: how lab skills are rated 1–4.
 - `course/roadmap.md`: every unit and lesson, with status. Its format is at the top of the file.
 - `units/NN-unit-title/`: `lessons/` (one record per lesson), `diagrams/`, `walkthrough/`, `lab.md`.
-- `course/lab-template/`: copied into each new lab repo by `create-lab`.
+- `course/lab-template/`: copied into each new lab repo by `create-lab`. Its `design-doc.md` and `diagram-style.md` are for lessons too.
 - `notes/`: ideas to park and come back to, one file per topic.
 - `course/decisions/`: ADRs. Never edit one; supersede it with a new one.
 - `sealed/` and `private/` are gitignored. Never commit them. Open `sealed/` only during `grade-lab`.

@@ -42,7 +42,7 @@ Format: **Decision.** Why. *Gives up:* what it costs.
 
 **D15. Notes live in a folder, one file per topic.** *Gives up:* one place to scan.
 
-**D16. A diagram style guide exists and is shared by the course repo and the lab template.** Its contents are undecided. *Gives up:* nothing.
+**D16. A diagram style guide exists and is shared by the course repo and the lab template.** It lives in `course/lab-template/diagram-style.md`. Shapes and labels follow common conventions so the habits carry over to other repos. *Gives up:* nothing.
 
 **D17. The topic map is temporary.** It lives in `units/00-unit-zero/`, not the permanent structure.
 
