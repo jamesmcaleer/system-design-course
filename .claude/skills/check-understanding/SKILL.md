@@ -11,4 +11,4 @@ description: Check the student's understanding of the current lesson. Use when t
 - Where it fits, ask when the concept would be the wrong choice.
 - After each answer, rate the topic solid, shaky or missed, with one line of feedback.
 - Work on shaky or missed topics with follow-up questions and drills until they click or are clearly better left for later.
-- End with a list of each topic and its rating.
+- End with a list of each topic and its rating. Rate the student's understanding at the end of the lesson, not their first answer.

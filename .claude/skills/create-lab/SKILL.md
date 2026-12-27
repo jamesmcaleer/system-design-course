@@ -1,7 +1,6 @@
 ---
 name: create-lab
 description: Create the lab repo for the current lab from the lab template. Use after the rubric is sealed, when the student is ready to start the lab.
-disable-model-invocation: true
 ---
 
 # Create the lab repo

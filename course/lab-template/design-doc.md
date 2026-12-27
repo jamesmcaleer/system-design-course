@@ -1,6 +1,7 @@
 # {System name}: design doc
 
-<!-- Fill in the sections the lab needs. A small lab can leave some short or empty. -->
+<!-- Fill in the sections the lab needs. A small lab can leave some short or empty.
+Keep this doc current during the build. When a decision changes, update its section and add a line on what changed and why. -->
 
 ## 1. Context and scope
 
@@ -98,6 +99,7 @@
 
 | Requirement | Test | Pass line |
 |---|---|---|
+| Baseline | {Same load, against an endpoint that does no work} | None: shows how much of a result is the laptop |
 | {Requirement} | {How it's tested: load, rate, duration, failure injected} | {Number} |
 
 ## 7. Results and reflection
@@ -106,6 +108,7 @@
 
 | Requirement | Target | Measured | Result |
 |---|---|---|---|
+| Baseline | None | {Measured} | |
 | {Requirement} | {Target} | {Measured} | {pass / fail} |
 
 {What surprised you, what you'd change, and why.}

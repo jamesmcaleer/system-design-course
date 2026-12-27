@@ -18,6 +18,8 @@ A self-paced system design course, built and taught with Claude.
 
 | Path | What's there |
 |---|---|
+| [course/end-state.md](course/end-state.md) | The goals: what the student can do by the end |
+| [course/grading-scale.md](course/grading-scale.md) | How labs are rated |
 | [course/roadmap.md](course/roadmap.md) | Every unit and lesson, with dates and status |
 | [course/decisions/](course/decisions/) | Final decisions (ADRs) |
 | [course/lab-template/](course/lab-template/) | What each new lab repo starts from: the builder's instructions, the design doc template |

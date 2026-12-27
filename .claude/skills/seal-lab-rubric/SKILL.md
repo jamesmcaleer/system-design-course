@@ -1,7 +1,6 @@
 ---
 name: seal-lab-rubric
 description: Have a subagent write the sealed grading rubric for the current lab. Use when the lab brief is final.
-disable-model-invocation: true
 ---
 
 # Seal the lab rubric

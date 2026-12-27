@@ -31,6 +31,8 @@ Teach every topic as two things: how it works inside a real system, and how a te
 
 ## Repo
 
+- `course/end-state.md`: the course's goals, as what the student can do by the end.
+- `course/grading-scale.md`: how lab skills are rated 1–4.
 - `course/roadmap.md`: every unit and lesson, with status. Its format is at the top of the file.
 - `units/NN-unit-title/`: `lessons/` (one record per lesson), `diagrams/`, `walkthrough/`, `lab.md`.
 - `course/lab-template/`: copied into each new lab repo by `create-lab`.

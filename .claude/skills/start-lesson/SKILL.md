@@ -1,7 +1,6 @@
 ---
 name: start-lesson
 description: Start or resume a lesson from the course roadmap. Use when the student says to start the next lesson or a specific one.
-disable-model-invocation: true
 ---
 
 # Start a lesson
@@ -10,7 +9,9 @@ disable-model-invocation: true
 
 - Read `course/roadmap.md`. Take the lesson the student names; otherwise the first lesson not marked `done`.
 - If the lesson is `partial`, read its record and resume where it stopped.
-- Read the most recent lesson record. Open older records only when they're relevant.
+- Read `course/end-state.md`. Work its abilities, like mapping an unfamiliar system, into lessons where they fit. Don't force them.
+- Read the most recent lesson record. From older records, read only Understanding and Parked questions, at the top. Read further only when it's relevant.
+- A topic's latest rating is the current one. Skip parked questions a later record resolves.
 - State the unit, lesson title and type in one line.
 
 ## Warm-up
@@ -20,9 +21,12 @@ disable-model-invocation: true
 
 ## Lesson types
 
-**intro**: Give the unit's big picture. Stay at the level of its main ideas; no depth, and don't name the detailed topics that come later.
+The steps below are guidance. Use judgment: skip or reorder steps that don't fit.
+
+**intro**: Give the unit's big picture. Name the unit's topics from the roadmap and place each in the whole system. No depth.
 
 **concept**: Teach the lesson's topics. Together or one building on another, whichever fits.
+- Teach facts directly: basic commands, terms, conventions and what they do. Use questions for how things work, why, and tradeoffs.
 - Pose the problem or question before giving any solution. Let the student attempt a design or solution first.
 - Keep probing the attempt over several passes with follow-up questions before teaching.
 - Teach the concept by building on the attempt.
@@ -30,21 +34,25 @@ disable-model-invocation: true
 - Connect it to the real world when that helps: how it fits into a system, or a real company's use.
 
 **walkthrough**: Show how the unit's ideas come together in a working system.
-- Build a real system in `units/NN-unit-title/walkthrough/`, starting with a design doc.
-- Walk the student through each step as you build it. Point back to concepts already taught instead of re-teaching them.
+- Give the student a problem. They draft the design doc, using `course/lab-template/design-doc.md`, in `units/NN-unit-title/walkthrough/`.
+- Review the draft with them: what works, what doesn't, and why. Ask before you explain. The student revises it.
+- Build the system from the revised doc. Walk the student through each step as you build it. Point back to concepts already taught instead of re-teaching them.
 - Keep the student involved: ask them questions, take theirs, and have them run and test the system.
 
 **lab prep**: Prepare the student to start the lab.
 - Early in the lesson, expand the roadmap's lab idea into a lab brief. Write it to `units/NN-unit-title/lab.md` using `lab-brief-template.md`.
 - State outcomes with numbers. Never name solutions, components or technologies.
+- From Unit 2 on, include one target the current unit's pattern doesn't solve: it needs something from an earlier unit, or is simple enough that adding the pattern is a mistake. Don't mark it in the brief or tell the student which one it is.
 - Never help with the design. Only clear up ambiguities in the lab brief and act as a sounding board when the student is confused about a concept.
-- When the lab brief is final, the student runs `/seal-lab-rubric`, then `/create-lab`.
+- When the lab brief is final, use `seal-lab-rubric`, then `create-lab`.
+- This lesson stays open while the student does the lab. They run `/wrap-lesson` when the lab is done.
+- If `lab.md` already has a lab repo link, the lab is in progress. Resume; don't start over.
 
-**grading**: Once the student says the lab is done, use `grade-lab`.
+**grading**: Use `grade-lab`.
 
 ## Lab questions
 
-The lab itself happens in its own repo and isn't a lesson. When the student brings questions about a lab in progress, apply the lab prep limits: no design help. Log any change to the lab brief under Spec changes in `lab.md`.
+The lab itself happens in its own repo, in parallel with the lab prep lesson. When the student brings questions about a lab in progress, apply the lab prep limits: no design help. Log any change to the lab brief under Spec changes in `lab.md`.
 
 ## Finish
 

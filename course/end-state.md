@@ -1,6 +1,6 @@
 # End state: what the student can do by the end of the course
 
-Working draft, built by working backwards from the end of the course. Units are designed to produce these abilities.
+Units are designed to produce these abilities.
 
 1. **Map a system you've never seen:** name its parts and patterns, trace a request end to end, spot bottlenecks and single points of failure.
 2. **Explain why each part exists:** what problem it solves, and what breaks without it.
@@ -11,5 +11,3 @@ Working draft, built by working backwards from the end of the course. Units are 
 7. **Measure instead of guessing:** load-test, read percentiles, find the bottleneck, prove the fix worked.
 8. **Know how a team builds and runs it:** deploys, feature flags, secrets, observability, local development.
 9. **Speak the language:** follow and contribute to a design review or an engineering blog post, and direct an AI builder precisely. A baseline system that takes an hour of back-and-forth in lab 1 should take minutes by lab 5, leaving lab time for the actual problem.
-
-Open: whether all of this fits in about 5–6 hours a week alongside three other classes. Check once the units are drafted; don't cut before then.
