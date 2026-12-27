@@ -1,3 +1,5 @@
+<img src="course/banner/banner.svg" alt="SD101, Intro to System Design: course progress" width="100%">
+
 # System Design Course
 
 A self-paced system design course, built and taught with Claude.

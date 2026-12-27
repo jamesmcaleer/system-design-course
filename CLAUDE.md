@@ -36,6 +36,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 - `course/grading-scale.md`: how lab skills are rated 1–4.
 - `course/roadmap.md`: every unit and lesson, with status. Its format is at the top of the file.
 - `units/NN-unit-title/`: `lessons/` (one record per lesson), `diagrams/`, `walkthrough/`, `lab.md`.
+- `course/banner/banner.py`: draws the README banner from the roadmap and lesson records. Add a palette name to switch colors; the names are in the script. Never edit `banner.svg` by hand.
 - `course/lab-template/`: copied into each new lab repo by `create-lab`. Its `design-doc.md` and `diagram-style.md` are for lessons too.
 - `notes/`: ideas to park and come back to, one file per topic.
 - `course/decisions/`: ADRs. Never edit one; supersede it with a new one.

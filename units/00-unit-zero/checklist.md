@@ -4,7 +4,7 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
 
 ## Next session
 
-Start by reading this checklist and `draft-decisions.md`. Suggested order: README progress → Docker hello world → wrap up Unit 0.
+Start by reading this checklist and `draft-decisions.md`. Suggested order: Docker hello world → wrap up Unit 0.
 
 ## Done
 
@@ -18,9 +18,7 @@ Start by reading this checklist and `draft-decisions.md`. Suggested order: READM
 - [x] **Lesson design:** D27–D29, [lesson-design.md](lesson-design.md). Lab prep ends with the normal understanding check.
   - Parked: test whether Mermaid renders in the VS Code extension's chat.
 - [x] **Skills and the teacher's `CLAUDE.md`:** all six skills drafted (`start-lesson`, `check-understanding`, `wrap-lesson`, `seal-lab-rubric`, `create-lab`, `grade-lab`); `seal-lab-rubric` tested on a sample lab brief.
-- [ ] **Repo and persistence:** layout, lesson records, `lab.md` and templates decided (D30–D33, D43, D46–D48).
-  - Remaining: README progress (heatmap, completion indicator, Action vs. by hand).
-    - Idea for when the heatmap is built: show missed planned dates, and base status on GitHub's push timestamps rather than commit dates.
+- [x] **Repo and persistence:** layout, lesson records, `lab.md` and templates decided (D30–D33, D43, D46–D48). README progress is a banner drawn by `course/banner/banner.py`, refreshed by `wrap-lesson`; no heatmap, no Action.
 - [x] **Labs that test choosing a pattern:** one target per lab that the unit's pattern doesn't solve, from Unit 2 on (D55).
 - [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (D36–D43, D46, D48, D51). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
 - [x] **Rubric rework:** targets met/missed plus five skills rated 1–4 (D56), pass rule (D57), levels in [course/grading-scale.md](../../course/grading-scale.md), and a baseline run to account for noisy Docker timings.

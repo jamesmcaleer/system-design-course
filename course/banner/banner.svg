@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" data-palette="midnight" role="img" aria-label="SD101, Intro to System Design. 0% complete. Current lesson: 1.1  The whole system at low resolution" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<clipPath id="edge"><rect width="1200" height="430" rx="18"/></clipPath>
+<g clip-path="url(#edge)"><rect width="1200" height="430" fill="#17151f"/>
+<g fill="none" stroke="#b9a8ff" stroke-opacity=".18" stroke-width="2.5">
+<rect x="-46" y="-18" width="118" height="58" rx="7"/><path d="M-32 5h59M-32 19h35"/>
+<path d="M330 -25v52a37.0 9 0 0 0 74 0v-52M330 1a37.0 9 0 0 0 74 0"/><ellipse cx="367.0" cy="-25" rx="37.0" ry="9"/>
+<rect x="985" y="26" width="104" height="54" rx="7"/><path d="M999 47h52M999 61h31"/>
+<path d="M1150 29v54a39.0 9 0 0 0 78 0v-54M1150 56a39.0 9 0 0 0 78 0"/><ellipse cx="1189.0" cy="29" rx="39.0" ry="9"/>
+<rect x="-60" y="392" width="150" height="46" rx="5"/><path d="M-30 392v46M0 392v46M30 392v46M60 392v46"/>
+<rect x="190" y="384" width="112" height="60" rx="7"/><path d="M204 408h56M204 422h33"/>
+<path d="M400 391v62a38.0 9 0 0 0 76 0v-62M400 422a38.0 9 0 0 0 76 0"/><ellipse cx="438.0" cy="391" rx="38.0" ry="9"/>
+<rect x="575" y="388" width="120" height="60" rx="7"/><path d="M589 412h60M589 426h36"/>
+<circle cx="821.0" cy="409.0" r="31.0"/><path d="M821 392v17l12 8"/>
+<rect x="930" y="392" width="150" height="44" rx="5"/><path d="M960 392v44M990 392v44M1020 392v44M1050 392v44"/>
+<rect x="1140" y="376" width="110" height="60" rx="7"/><path d="M1154 400h55M1154 414h33"/>
+<path d="M72 10H330"/>
+<path d="M404 6H1037V26"/>
+<path d="M1089 53H1150"/>
+<path d="M1189 92V376"/>
+<path d="M90 415H190"/>
+<path d="M302 415H400"/>
+<path d="M476 415H575"/>
+<path d="M695 409H790"/>
+<path d="M852 409H930"/>
+<path d="M1080 409H1140"/>
+</g>
+<circle r="5" fill="#b9a8ff" fill-opacity=".38"><animateMotion dur="3.0s" begin="-0s" repeatCount="indefinite" path="M404 6H1037V26"/></circle>
+<circle r="5" fill="#b9a8ff" fill-opacity=".38"><animateMotion dur="3.7s" begin="-1s" repeatCount="indefinite" path="M1189 92V376"/></circle>
+<circle r="5" fill="#b9a8ff" fill-opacity=".38"><animateMotion dur="4.4s" begin="-2s" repeatCount="indefinite" path="M90 415H190"/></circle>
+<circle r="5" fill="#b9a8ff" fill-opacity=".38"><animateMotion dur="5.1s" begin="-3s" repeatCount="indefinite" path="M476 415H575"/></circle>
+<circle r="5" fill="#b9a8ff" fill-opacity=".38"><animateMotion dur="5.8s" begin="-4s" repeatCount="indefinite" path="M852 409H930"/></circle>
+</g>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#ff6b6b" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="99.2 804.2" stroke-dashoffset="0.0" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#ff9f43" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="114.4 804.2" stroke-dashoffset="-106.2" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#feca57" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="99.2 804.2" stroke-dashoffset="-227.6" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#1dd1a1" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="114.4 804.2" stroke-dashoffset="-333.8" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#48dbfb" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="68.9 804.2" stroke-dashoffset="-455.2" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#54a0ff" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="114.4 804.2" stroke-dashoffset="-531.1" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#a06bff" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="99.2 804.2" stroke-dashoffset="-652.5" transform="rotate(-90 195 215)"/>
+<circle cx="195" cy="215" r="128" fill="none" stroke="#ff6bc1" stroke-opacity="0.2" stroke-width="30" stroke-dasharray="38.5 804.2" stroke-dashoffset="-758.7" transform="rotate(-90 195 215)"/>
+<text x="195" y="229" font-size="62" font-weight="700" fill="#ffffff" text-anchor="middle">0%</text>
+<text x="195" y="261" font-size="19" font-weight="400" fill="#aaa4bd" text-anchor="middle">0 of 53 lessons</text>
+<text x="400" y="102" font-size="74" font-weight="800" fill="#ffffff" text-anchor="start">SD101</text>
+<text x="642" y="102" font-size="30" font-weight="400" fill="#cfcadd" text-anchor="start">Intro to System Design</text>
+<rect x="400" y="135" width="400" height="92" rx="12" fill="#262233"/>
+<text x="420" y="167" font-size="18" font-weight="400" fill="#aaa4bd" text-anchor="start">Current lesson</text>
+<text x="420" y="203" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">1.1  The whole system at low resolution</text>
+<rect x="816" y="135" width="158" height="92" rx="12" fill="#262233"/>
+<text x="836" y="167" font-size="18" font-weight="400" fill="#aaa4bd" text-anchor="start">Hours</text>
+<text x="836" y="203" font-size="24" font-weight="600" fill="#ffffff" text-anchor="start">0 / 125</text>
+<rect x="990" y="135" width="160" height="92" rx="12" fill="#262233"/>
+<text x="1010" y="167" font-size="18" font-weight="400" fill="#aaa4bd" text-anchor="start">Labs passed</text>
+<text x="1010" y="203" font-size="24" font-weight="600" fill="#ffffff" text-anchor="start">0 / 8</text>
+<rect x="400.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="1"><animate attributeName="fill-opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></rect>
+<rect x="412.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<rect x="424.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<rect x="436.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<rect x="448.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<rect x="460.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<rect x="472.0" y="275" width="10.0" height="54" rx="2" fill="#ff6b6b" fill-opacity="0.2"></rect>
+<text x="400" y="358" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">Anatomy</text>
+<rect x="495.0" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="505.5" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="516.0" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="526.5" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="537.0" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="547.5" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="558.0" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<rect x="568.5" y="275" width="8.5" height="54" rx="2" fill="#ff9f43" fill-opacity="0.2"></rect>
+<text x="495" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Server</text>
+<rect x="590.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="602.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="614.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="626.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="638.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="650.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<rect x="662.0" y="275" width="10.0" height="54" rx="2" fill="#feca57" fill-opacity="0.2"></rect>
+<text x="590" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Database</text>
+<rect x="685.0" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="695.5" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="706.0" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="716.5" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="727.0" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="737.5" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="748.0" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<rect x="758.5" y="275" width="8.5" height="54" rx="2" fill="#1dd1a1" fill-opacity="0.2"></rect>
+<text x="685" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Scaling</text>
+<rect x="780.0" y="275" width="14.8" height="54" rx="2" fill="#48dbfb" fill-opacity="0.2"></rect>
+<rect x="796.8" y="275" width="14.8" height="54" rx="2" fill="#48dbfb" fill-opacity="0.2"></rect>
+<rect x="813.6" y="275" width="14.8" height="54" rx="2" fill="#48dbfb" fill-opacity="0.2"></rect>
+<rect x="830.4" y="275" width="14.8" height="54" rx="2" fill="#48dbfb" fill-opacity="0.2"></rect>
+<rect x="847.2" y="275" width="14.8" height="54" rx="2" fill="#48dbfb" fill-opacity="0.2"></rect>
+<text x="780" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Data</text>
+<rect x="875.0" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="885.5" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="896.0" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="906.5" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="917.0" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="927.5" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="938.0" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<rect x="948.5" y="275" width="8.5" height="54" rx="2" fill="#54a0ff" fill-opacity="0.2"></rect>
+<text x="875" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Async</text>
+<rect x="970.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="982.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="994.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="1006.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="1018.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="1030.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<rect x="1042.0" y="275" width="10.0" height="54" rx="2" fill="#a06bff" fill-opacity="0.2"></rect>
+<text x="970" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Production</text>
+<rect x="1065.0" y="275" width="26.0" height="54" rx="2" fill="#ff6bc1" fill-opacity="0.2"></rect>
+<rect x="1093.0" y="275" width="26.0" height="54" rx="2" fill="#ff6bc1" fill-opacity="0.2"></rect>
+<rect x="1121.0" y="275" width="26.0" height="54" rx="2" fill="#ff6bc1" fill-opacity="0.2"></rect>
+<text x="1065" y="358" font-size="17" font-weight="400" fill="#aaa4bd" text-anchor="start">Capstone</text>
+</svg>
