@@ -20,7 +20,7 @@ Diagrams that mix levels of detail or use different symbols each time are hard t
 
 ## Decision
 
-We will start diagrams as hand sketches, on paper or a tablet. Claude will translate a photo of the sketch into Mermaid exactly as drawn, without adding or fixing anything. Later changes will be made by prompting.
+We will start diagrams as hand sketches, on paper or a tablet. Claude will translate a photo of the sketch into Mermaid exactly as drawn, without adding or fixing anything. Later changes will be made by drawing on the existing diagram or by prompting. The images will be deleted once the student approves the Mermaid version.
 
 We will use the zoom levels of the C4 model: context, containers and components. We will rarely draw the code level. All Mermaid diagrams will follow `course/lab-template/diagram-style.md`, in the course and in lab repos.
 
@@ -30,6 +30,7 @@ We won't keep diagrams in Excalidraw or other drawing tools.
 
 - Diagrams show up on GitHub and in Markdown previews, and git shows what changed.
 - Each diagram has one level of detail, and all of them use the same style.
+- The original sketches aren't kept, so there's no record of how a diagram started.
 - Mermaid controls the layout, so large diagrams can look awkward.
 - Mistakes in a sketch carry over into the Mermaid version, which is intended.
 - Mermaid doesn't show up in the terminal, so quick sketches in chat are plain text.

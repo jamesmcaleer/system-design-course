@@ -1,0 +1,4 @@
+# Tablet images waiting to be turned into Mermaid
+/sketches/*
+!/sketches/.gitkeep
+.DS_Store

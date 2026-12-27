@@ -3,3 +3,6 @@ sealed/
 # Local-only material that stays out of the public repo
 private/
 .DS_Store
+# Tablet images waiting to be turned into Mermaid
+/sketches/*
+!/sketches/.gitkeep

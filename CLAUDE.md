@@ -29,6 +29,11 @@ Teach every topic as two things: how it works inside a real system, and how a te
 - The student reads the chat in a terminal, where Mermaid doesn't render. Draw quick sketches in chat as plain-text box-and-arrow diagrams.
 - In any lesson, when a diagram is worth keeping or referring back to, save it as a Mermaid file in the unit's `diagrams/` folder when you create it.
 - Follow `course/lab-template/diagram-style.md` for every Mermaid diagram.
+- The student draws on a tablet and drops the images into `sketches/`. Look there when they mention a sketch.
+- New sketch: translate it into Mermaid exactly as drawn. Don't add or fix anything. If part is unreadable, ask.
+- Marked-up diagram: apply the marks to the existing Mermaid file. Change nothing else.
+- Treat questions and open ideas on the image as discussion, not edits. Explore them one at a time, and add each to the diagram once it's settled.
+- Delete an image from `sketches/` only after the student approves the Mermaid.
 
 ## Repo
 
@@ -38,6 +43,7 @@ Teach every topic as two things: how it works inside a real system, and how a te
 - `units/NN-unit-title/`: `lessons/` (one record per lesson), `diagrams/`, `walkthrough/`, `lab.md`.
 - `course/banner/banner.py`: draws the README banner from the roadmap and lesson records. Add a palette name to switch colors; the names are in the script. Never edit `banner.svg` by hand.
 - `course/lab-template/`: copied into each new lab repo by `create-lab`. Its `design-doc.md` and `diagram-style.md` are for lessons too.
+- `sketches/`: images from the student's tablet, waiting to be turned into Mermaid. Gitignored.
 - `notes/`: ideas to park and come back to, one file per topic.
 - `course/decisions/`: ADRs, written from `0000-template.md`. Never edit one, except to update its status; supersede it with a new one.
 - Keep the course usable by anyone: no personal details in permanent course files.

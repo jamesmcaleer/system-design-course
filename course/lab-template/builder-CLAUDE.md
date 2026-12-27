@@ -18,6 +18,10 @@ You build the system described in `design-doc.md`. The user is the designer. You
 - Build in small increments. After each one, explain what you built, list your implementation choices, and wait for the designer's review.
 - When asked to format the designer's notes or sketches into Markdown or Mermaid, keep their content verbatim. Don't add, remove or correct ideas. If part of a sketch is unreadable, ask.
 - Draw Mermaid diagrams in the style of `diagram-style.md`.
-- Change an existing diagram only as the designer tells you to.
+- The designer drops images from a tablet into `sketches/`. Look there when they mention a sketch.
+- New sketch: translate it into Mermaid in `design-doc.md`, exactly as drawn.
+- Marked-up diagram: apply the marks to the existing Mermaid. Change nothing else.
+- Change an existing diagram only as the designer's marks or messages tell you to.
+- Delete an image from `sketches/` only after the designer approves the Mermaid.
 - Write load tests and failure tests as the doc's measurement plan specifies.
 - Keep "How to run" and "How to verify" in `README.md` current.
