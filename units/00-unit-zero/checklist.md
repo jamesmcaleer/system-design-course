@@ -4,7 +4,7 @@ What Unit 0 has to produce before Unit 1 starts, with the open questions under e
 
 ## Next session
 
-Start by reading this checklist and `draft-decisions.md`. Suggested order: Docker hello world → wrap up Unit 0.
+Start by reading this checklist and `draft-decisions.md`. Suggested order: test `grade-lab` → wrap up Unit 0.
 
 ## Done
 
@@ -23,12 +23,18 @@ Start by reading this checklist and `draft-decisions.md`. Suggested order: Docke
 - [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (D36–D43, D46, D48, D51). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
 - [x] **Rubric rework:** targets met/missed plus five skills rated 1–4 (D56), pass rule (D57), levels in [course/grading-scale.md](../../course/grading-scale.md), and a baseline run to account for noisy Docker timings.
 - [x] **Test `seal-lab-rubric`:** three runs on a throwaway brief. It now checks the brief for problems before writing, and lists only 3–5 behaviors under skill 4.
-- [ ] **Test `grade-lab`** on a throwaway build, after the Docker hello world. The brief is `private/test-lab/lab.md` and its rubric is `sealed/lab-test-rubric.md` (both local only).
+- [ ] **Test `grade-lab`** on a throwaway build.
+  - Ready: the brief `private/test-lab/lab.md` and its rubric `sealed/lab-test-rubric.md` (both local only).
+  - Claude builds a small version of the lab in `../labs/`, from the lab template: design doc, code, "How to run", "How to verify", baseline run and results.
+  - Plant a few mistakes, and list them in `private/test-lab/` before grading. Include a missed target, a weak justification in the design doc, and a reported result that doesn't match the tests.
+  - Link the build under "Lab repo" in the brief. Run `grade-lab` in a fresh session that isn't told about the mistakes, pointing it to the test paths.
+  - Check that it finds the mistakes, gives sensible ratings, applies the pass rule, and doesn't show the verdict early.
+  - Fix the skill if needed, then delete the build, brief and rubric.
 - [x] **Grading:** rubric authoring (D44), pass rule (D57), public rubrics (D47), grading flow and conversation (D49, D50).
 - [x] **Diagram style guide:** C4 zoom levels (D41), sketch-to-Mermaid flow (D59), and shapes, arrows and colors in [diagram-style.md](../../course/lab-template/diagram-style.md). Every lab repo gets a copy.
 - [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (D40); C4 for diagrams (D41); planning and doc-to-code walkthroughs done.
 - [x] **Roadmap:** all 7 units and the capstone planned in `course/roadmap.md`, with dates and breaks (D53, D54). Recalibrate after units 1–2.
-- [ ] **Docker hello world**
+- [x] **Docker hello world:** images, containers, ports, volumes and Compose.
 
 ## Wrap up Unit 0
 

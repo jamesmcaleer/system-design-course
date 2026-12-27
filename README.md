@@ -2,7 +2,7 @@
 
 # System Design Course
 
-A self-paced system design course, built and taught with Claude.
+A self-paced system design course. This repo is built for an AI agent to teach it.
 
 **Why:** Code is increasingly written with AI agents. What matters more and more is understanding how code fits into and affects a system: recognizing architectures and patterns, knowing their tradeoffs, using the right terms, drawing the diagrams, and going from a problem to a design built from known patterns. This course builds that skill on purpose, with hands-on labs where results get measured, before a job demands it and leaves no time to learn it properly.
 
