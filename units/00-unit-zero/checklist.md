@@ -24,9 +24,10 @@ Start by reading this checklist and `draft-decisions.md`. Suggested order: diagr
 - [x] **Labs that test choosing a pattern:** one target per lab that the unit's pattern doesn't solve, from Unit 2 on (D55).
 - [x] **Labs:** flow, lab brief, builder, design doc, lab template, mid-lab questions and lab notes decided (D36–D43, D46, D48, D51). Laptop-scale numbers with capped containers (see [lab-environment.md](lab-environment.md)).
 - [x] **Rubric rework:** targets met/missed plus five skills rated 1–4 (D56), pass rule (D57), levels in [course/grading-scale.md](../../course/grading-scale.md), and a baseline run to account for noisy Docker timings.
-- [ ] **Test `seal-lab-rubric` and `grade-lab`** (both changed in the rubric rework) on a throwaway lab whose scenario isn't close to any roadmap lab.
+- [x] **Test `seal-lab-rubric`:** three runs on a throwaway brief. It now checks the brief for problems before writing, and lists only 3–5 behaviors under skill 4.
+- [ ] **Test `grade-lab`** on a throwaway build, after the Docker hello world. The brief is `private/test-lab/lab.md` and its rubric is `sealed/lab-test-rubric.md` (both local only).
 - [x] **Grading:** rubric authoring (D44), pass rule (D57), public rubrics (D47), grading flow and conversation (D49, D50).
-- [ ] **Diagram style guide:** C4 zoom levels decided (D41). Remaining: colors, shapes, Mermaid vs. Excalidraw; shared with the lab template.
+- [ ] **Diagram style guide:** C4 zoom levels (D41) and sketch-to-Mermaid flow (D59) decided. Remaining: pick a palette from [diagram-palettes.md](diagram-palettes.md) (readable on dark and white backgrounds), then shapes and arrows. Share it with the lab template.
 - [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (D40); C4 for diagrams (D41); planning and doc-to-code walkthroughs done.
 - [x] **Roadmap:** all 7 units and the capstone planned in `course/roadmap.md`, with dates and breaks (D53, D54). Recalibrate after units 1–2.
 - [ ] **Docker hello world**

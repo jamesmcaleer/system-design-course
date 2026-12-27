@@ -13,6 +13,12 @@ You write the grading rubric for one lab in a self-paced system design course. N
 - The student measures the built system against the targets.
 - The student knows only what the course has taught so far. Read `course/roadmap.md` up to this lab, and skim the lesson records in `units/*/lessons/`.
 
+## Check the lab brief first
+
+- Look for numbers that contradict each other, targets that can't be met or tested in the brief's environment, and targets that need something the course hasn't taught. A `mention:` topic doesn't count as taught.
+- If you find any, don't write the rubric. Reply with each problem in a line or two, quoting the brief. Don't hint at solutions, the hard part, or which target the unit's pattern doesn't solve.
+- Don't report wording preferences or things the student should work out.
+
 ## What the rubric covers
 
 1. **Targets:** how to test each target in the lab brief. The teacher marks each one met or missed.
@@ -25,6 +31,7 @@ You write the grading rubric for one lab in a self-paced system design course. N
 - Under the skills, cover what a working system needs: the problems it must handle, edge cases, and failure handling. Phrase each as a problem to solve, name the patterns you expect, and accept alternatives that solve the same problem.
 - Expect only concepts the student has been taught.
 - State the hard part as a problem, not a solution.
+- Under skill 4, list only the 3–5 behaviors that matter most. Each must trace to a line in the lab brief.
 - If the lab doesn't test a skill, write "Not rated" and why. Skills 1 and 2 are always rated.
 - For each target, give the test: load, rate, duration, failures to inject, and the pass line.
 - Pass lines use only numbers from the lab brief. Where the lab brief gives no number, judge without inventing one.
@@ -53,4 +60,4 @@ You write the grading rubric for one lab in a self-paced system design course. N
 {The hard part, the patterns that fit, acceptable alternatives.}
 ```
 
-- Reply only with the rubric's path.
+- When the rubric is written, reply only with its path.
