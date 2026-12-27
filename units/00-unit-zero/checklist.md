@@ -26,7 +26,7 @@ Start by reading this checklist and `draft-decisions.md`. Suggested order: test 
 - [ ] **Test `grade-lab`** on a throwaway build.
   - Ready: the brief `private/test-lab/lab.md` and its rubric `sealed/lab-test-rubric.md` (both local only).
   - Claude builds a small version of the lab in `../labs/`, from the lab template: design doc, code, "How to run", "How to verify", baseline run and results.
-  - Plant a few mistakes, and list them in `private/test-lab/` before grading. Include a missed target, a weak justification in the design doc, and a reported result that doesn't match the tests.
+  - Plant a few mistakes, and give the student the list before grading. Keep it out of the repo and the build, so the grading session can't read it. Include a missed target, a weak justification in the design doc, and a reported result that doesn't match the tests.
   - Link the build under "Lab repo" in the brief. Run `grade-lab` in a fresh session that isn't told about the mistakes, pointing it to the test paths.
   - Check that it finds the mistakes, gives sensible ratings, applies the pass rule, and doesn't show the verdict early.
   - Fix the skill if needed, then delete the build, brief and rubric.
