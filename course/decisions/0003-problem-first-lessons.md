@@ -10,7 +10,7 @@ Accepted
 
 The goal of a lesson is that the student can use a concept in a new situation, not only recognize it. An explanation can feel clear without the student being able to apply it.
 
-Lessons are conversations with Claude, so the teacher can respond to the student's own reasoning. Lessons also differ a lot, so a fixed script won't fit all of them.
+Lessons are conversations with an agent, so the teacher can respond to the student's own reasoning. Lessons also differ a lot, so a fixed script won't fit all of them.
 
 ## Options considered
 

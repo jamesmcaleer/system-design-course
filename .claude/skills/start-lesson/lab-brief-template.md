@@ -15,6 +15,8 @@ The lab brief gives targets, not solutions. The design is yours.
 
 ## Targets
 
+Each target is a number that a non-functional requirement must meet.
+
 - {Outcome with a number: throughput, latency percentile, availability, data limits}
 - {Outcome with a number}
 

@@ -8,7 +8,7 @@ Accepted
 
 ## Context
 
-Claude has two roles in this course. In lessons it is the teacher. In labs it is the builder, which implements the student's design and must not see the lab brief or judge the design.
+The agent has two roles in this course. In lessons it is the teacher. In labs it is the builder, which implements the student's design and must not see the lab brief or judge the design.
 
 Claude Code loads `CLAUDE.md` files from the current folder and every folder above it. A session started in a lab folder inside the course repo would load the teacher's instructions along with the builder's.
 
@@ -33,6 +33,6 @@ We won't copy the lab brief or any other course material into a lab repo. We won
 - The builder starts with only its own instructions and the student's design doc.
 - Each lab repo stands alone, with its own history and instructions for running and verifying it.
 - Each lab keeps the version of the template it started with. A later fix to the template doesn't reach older labs.
-- The student switches between two repos and two Claude sessions during a lab.
+- The student switches between two repos and two agent sessions during a lab.
 - The course's work is spread over several repos, so finding a lab depends on the link in `lab.md`.
 - The separation is not a security barrier. The course repo is on the same machine, so the builder could still read the lab brief if pointed to it.

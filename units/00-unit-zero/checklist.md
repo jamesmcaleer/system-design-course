@@ -37,8 +37,8 @@ In order, once everything above is done:
 - [x] **Write the ADRs:** 14 ADRs and a template in [course/decisions/](../../course/decisions/).
 - [x] **Move rules that live only in Unit 0 files** to a permanent place: how to present case studies, testable lab targets and Toxiproxy are now in `start-lesson`.
 - [x] **Clean up `units/00-unit-zero/`:** kept this checklist, the topic map and the test diagrams. Tasks for later in the course moved to `notes/`.
-- [ ] **Finish the README** so anyone can use the repo: prerequisites (including basic operating systems concepts), how to start, personal details kept minimal.
-- [ ] **Dry-run the skills:** start, check and wrap a throwaway lesson, then undo it.
+- [x] **Finish the README** so anyone can use the repo: prerequisites, how to start, personal details kept minimal.
+- [ ] **Full test run with a real lab:** one lesson, one walkthrough and one lab that introduce what system design is. Run the real skills from start to grade, and create a real lab repo. Then improve the skills based on what we find.
 - [ ] **Fresh review of the whole repo** by a subagent: conflicts, contradictions, whether everything serves the goals.
   - Check that every skill or process that creates or edits a document has a valid template, and that its instructions say where to find it.
 - [ ] **Remove the Unit 0 notice** from `CLAUDE.md`, and update the README status.

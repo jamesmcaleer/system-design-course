@@ -14,13 +14,13 @@ Diagrams that mix levels of detail or use different symbols each time are hard t
 
 ## Options considered
 
-- **Excalidraw or another drawing tool.** It gives full control over the layout. Not chosen because git can't show clearly what changed, and Claude can't edit the drawings as easily.
+- **Excalidraw or another drawing tool.** It gives full control over the layout. Not chosen because git can't show clearly what changed, and the agent can't edit the drawings as easily.
 - **Mermaid from the start.** There would be no translation step. Not chosen because writing diagram code gets in the way of thinking.
 - **Hand sketches, translated into Mermaid.** Chosen. The student thinks on paper, and the repo keeps a version that's easy to change.
 
 ## Decision
 
-We will start diagrams as hand sketches, on paper or a tablet. Claude will translate a photo of the sketch into Mermaid exactly as drawn, without adding or fixing anything. Later changes will be made by drawing on the existing diagram or by prompting. The images will be deleted once the student approves the Mermaid version.
+We will start diagrams as hand sketches, on paper or a tablet. The agent will translate a photo of the sketch into Mermaid exactly as drawn, without adding or fixing anything. Later changes will be made by drawing on the existing diagram or by prompting. The images will be deleted once the student approves the Mermaid version.
 
 We will use the zoom levels of the C4 model: context, containers and components. We will rarely draw the code level. All Mermaid diagrams will follow `course/lab-template/diagram-style.md`, in the course and in lab repos.
 

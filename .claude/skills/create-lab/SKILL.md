@@ -12,4 +12,5 @@ description: Create the lab repo for the current lab from the lab template. Use 
 5. Copy nothing else from the course repo. Never copy the lab brief.
 6. Initialize git, commit, and create a public GitHub repo with the same name. Push.
 7. Add the GitHub link and the local folder path under "Lab repo" in `lab.md`.
-8. Tell the student to open a new Claude Code session in the lab folder.
+8. Add the GitHub link to the unit's row in the course README's Units table.
+9. Tell the student to open a new session in the lab folder.

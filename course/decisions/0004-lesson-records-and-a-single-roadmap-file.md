@@ -8,7 +8,7 @@ Accepted
 
 ## Context
 
-Each Claude session starts without memory of earlier ones. The repo has to tell the teacher what has been taught, what the student understood, and what comes next.
+Each agent session starts without memory of earlier ones. The repo has to tell the teacher what has been taught, what the student understood, and what comes next.
 
 Reading every past lesson in full would use up a session's context. The student also wants to see progress and compare hours spent with the estimates.
 

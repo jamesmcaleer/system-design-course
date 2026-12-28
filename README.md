@@ -2,31 +2,75 @@
 
 # System Design Course
 
-A self-paced system design course. This repo is built for an AI agent to teach it.
-
-**Why:** Code is increasingly written with AI agents. What matters more and more is understanding how code fits into and affects a system: recognizing architectures and patterns, knowing their tradeoffs, using the right terms, drawing the diagrams, and going from a problem to a design built from known patterns. This course builds that skill on purpose, with hands-on labs where results get measured, before a job demands it and leaves no time to learn it properly.
-
-**Not interview prep.** It's a long-term engineering skill; interview benefits are a side effect.
+A system design course taught by an AI agent. You learn a concept, design a system that needs it, and measure whether your design works.
 
 **Status:** Unit 0, designing the course itself. Unit 1 starts January 2027.
 
+## Why
+
+Code is increasingly written with AI agents. What matters more and more is understanding how code fits into and affects a system: recognizing architectures and patterns, knowing their tradeoffs, using the right terms, drawing the diagrams, and going from a problem to a design built from known patterns.
+
 ## How it works
 
-- **Units** cover one area of system design each. A unit is a series of lessons: an intro, concept lessons, often a walkthrough, then lab prep and grading.
-- **Lessons** are interactive sessions with Claude as the teacher, started with `/start-lesson` and closed with `/wrap-lesson`.
-- **Labs** happen in separate repos. The student writes a design doc, an AI builder implements it without filling design gaps, and the result is measured against the lab brief's targets. A sealed rubric grades it.
+1. **Learn.** Each lesson teaches a concept, like caching or load balancing. The agent starts with a problem the concept solves and asks how you would solve it. Then it teaches the concept, starting from your answer.
+2. **Design.** Each unit ends with a lab. You get a problem and measurable requirements, like how fast the system must respond under a given load. You write the design doc. The ideas have to be yours: no AI will suggest or critique them at this stage.
+3. **Build.** A separate agent builds what your design doc says, in small steps. You stay in the loop. You review each step, and the agent turns to you when the design is unclear.
+4. **Measure.** You test the finished system and compare the results with each requirement.
+5. **Grade.** The agent grades the lab with a rubric that was written and sealed before you started.
 
-## Where things are
+## Units
 
-| Path | What's there |
+The [roadmap](course/roadmap.md) has every lesson, date and lab idea.
+
+| Unit | Title | Lab repo |
+|---|---|---|
+| 0 | [Designing the course](units/00-unit-zero/) | |
+| 1 | Anatomy of a system | |
+| 2 | The server | |
+| 3 | The database | |
+| 4 | Scaling the stateless tier | |
+| 5 | Scaling the data | |
+| 6 | Correctness and async | |
+| 7 | Surviving production | |
+| | Capstone | |
+
+## Skills
+
+These commands run the course.
+
+| Skill | What it does |
 |---|---|
-| [course/end-state.md](course/end-state.md) | The goals: what the student can do by the end |
-| [course/grading-scale.md](course/grading-scale.md) | How labs are rated |
-| [course/roadmap.md](course/roadmap.md) | Every unit and lesson, with dates and status |
-| [course/decisions/](course/decisions/) | Final decisions (ADRs) |
-| [course/lab-template/](course/lab-template/) | What each new lab repo starts from: the builder's instructions, the design doc template |
-| [.claude/skills/](.claude/skills/) | The skills that run lessons and labs |
-| [CLAUDE.md](CLAUDE.md) | The teacher's instructions |
-| `units/NN-unit-title/` | Each unit's lesson records, diagrams, walkthrough, lab brief and rubric |
-| [notes/](notes/) | Ideas parked for later |
-| [units/00-unit-zero/](units/00-unit-zero/) | Unit 0 working documents: the [checklist](units/00-unit-zero/checklist.md), [topic map](units/00-unit-zero/topic-map.md) and test diagrams |
+| [`/start-lesson`](.claude/skills/start-lesson/SKILL.md) | Starts the next lesson or resumes an unfinished one |
+| [`/check-understanding`](.claude/skills/check-understanding/SKILL.md) | Asks you questions at the end of a lesson, once the material is covered |
+| [`/wrap-lesson`](.claude/skills/wrap-lesson/SKILL.md) | Saves the lesson record and updates your progress |
+| [`/seal-lab-rubric`](.claude/skills/seal-lab-rubric/SKILL.md) | Writes the hidden grading rubric for a lab |
+| [`/create-lab`](.claude/skills/create-lab/SKILL.md) | Creates the lab's own repo |
+| [`/grade-lab`](.claude/skills/grade-lab/SKILL.md) | Tests the finished lab, discusses it with you and grades it |
+
+## Take the course
+
+You should be able to read and write basic code, and use a terminal and Git.
+
+You need [Claude Code](https://claude.com/claude-code) (or your harness of choice), [Docker](https://www.docker.com/), Python 3 and the [GitHub CLI](https://cli.github.com/), signed in.
+
+1. Fork this repo and clone your fork.
+2. Clear any existing progress. Delete the folders for Unit 1 and up in `units/`, set every lesson in the roadmap to `todo`, and remove their links from the table above.
+3. Set your own dates in the roadmap.
+4. Run `python3 course/banner/banner.py` to reset the banner.
+5. Open your harness in the repo and run `/start-lesson`.
+
+Wrapping a lesson pushes to your fork, and each lab gets its own public GitHub repo.
+
+## Want to make a different course?
+
+The structure of this course could work for other subjects where you build something and measure it. How that will work is still undecided. The open questions are in [Make the course subject agnostic](notes/make-the-course-subject-agnostic.md).
+
+## Index
+
+| Path | What it is |
+|---|---|
+| [Roadmap](course/roadmap.md) | Every unit and lesson |
+| [Decisions](course/decisions/) | Why the course works the way it does |
+| [Lab template](course/lab-template/) | What every lab repo starts from |
+| [Notes](notes/) | Ideas saved for later |
+| [CLAUDE.md](CLAUDE.md) | The agent's instructions as the teacher |

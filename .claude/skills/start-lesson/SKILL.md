@@ -12,6 +12,7 @@ description: Start or resume a lesson from the course roadmap. Use when the stud
 - Read `course/end-state.md`. Work its abilities, like mapping an unfamiliar system, into lessons where they fit. Don't force them.
 - Read the most recent lesson record. From older records, read only Understanding and Parked questions, at the top. Read further only when it's relevant.
 - A topic's latest rating is the current one. Skip parked questions a later record resolves.
+- If the unit has no folder in `units/`, create it and link the unit's title to it in the README's Units table.
 - State the unit, lesson title and type in one line.
 
 ## Warm-up
