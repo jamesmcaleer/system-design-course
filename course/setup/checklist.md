@@ -1,10 +1,10 @@
-# Unit 0 checklist
+# Course setup checklist
 
-What Unit 0 has to produce before Unit 1 starts, with the open questions under each item. Unit 0 is done when every box is checked.
+What has to be done before Unit 1 starts, with the open questions under each item. Setup is done when every box is checked.
 
 ## Next session
 
-Start by reading this checklist and the ADRs in `course/decisions/`. Next: wrap up Unit 0.
+Start by reading this checklist and the ADRs in `course/decisions/`. Next: run `/start-lesson` in a new session to begin Unit 0, lesson 1.
 
 ## Done
 
@@ -27,18 +27,25 @@ Start by reading this checklist and the ADRs in `course/decisions/`. Next: wrap 
 - [x] **Diagram style guide:** C4 zoom levels and sketch-to-Mermaid flow (ADR 12), and shapes, arrows and colors in [diagram-style.md](../../course/lab-template/diagram-style.md). Every lab repo gets a copy.
 - [x] **Design work, day to day:** design docs vs. RFCs, ADRs and specs; Google's model adopted for labs (ADR 11); C4 for diagrams (ADR 12); planning and doc-to-code walkthroughs done.
 - [x] **Roadmap:** all 7 units and the capstone planned in `course/roadmap.md`, with dates and breaks (ADR 2). Recalibrate after units 1–2.
-- [x] **Docker hello world:** images, containers, ports, volumes and Compose.
+- [x] **Docker hello world:** a first look at images, containers, ports, volumes and Compose. Taught properly in Unit 0's walkthrough.
 
-## Wrap up Unit 0
+## Wrap up setup
 
 In order, once everything above is done:
 
 - [x] **Clean up draft decisions:** replaced by the ADRs and deleted.
 - [x] **Write the ADRs:** 14 ADRs and a template in [course/decisions/](../../course/decisions/).
 - [x] **Move rules that live only in Unit 0 files** to a permanent place: how to present case studies, testable lab targets and Toxiproxy are now in `start-lesson`.
-- [x] **Clean up `units/00-unit-zero/`:** kept this checklist, the topic map and the test diagrams. Tasks for later in the course moved to `notes/`.
+- [x] **Clean up the setup files:** kept this checklist and the topic map, now in `course/setup/`. Tasks for later in the course moved to `notes/`.
 - [x] **Finish the README** so anyone can use the repo: prerequisites, how to start, personal details kept minimal.
-- [ ] **Full test run with a real lab:** one lesson, one walkthrough and one lab that introduce what system design is. Run the real skills from start to grade, and create a real lab repo. Then improve the skills based on what we find.
+- [x] **Make Unit 0 a real unit:** in the roadmap, README and banner, with the setup files moved out of `units/`.
+- [ ] **Run Unit 0:** use the real skills from start to grade, with a real lab repo. Then improve the skills based on what we find.
 - [ ] **Fresh review of the whole repo** by a subagent: conflicts, contradictions, whether everything serves the goals.
   - Check that every skill or process that creates or edits a document has a valid template, and that its instructions say where to find it.
-- [ ] **Remove the Unit 0 notice** from `CLAUDE.md`, and update the README status.
+- [ ] **Remove the setup notice** from `CLAUDE.md`, and update the README status. ADRs are locked from then on.
+
+## Found during Unit 0
+
+Problems with the skills, templates and rules, noted during lessons and fixed between them.
+
+None yet.

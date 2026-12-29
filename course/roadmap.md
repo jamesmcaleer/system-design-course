@@ -6,7 +6,7 @@
 - Planned dates are per unit and can change. Revisit them after units 1 and 2.
 - A `## Break` section marks time off, with its dates. A unit's planned dates can span a break.
 - Lessons are a numbered list: `N. **Title** · type · status`, with sub-points as needed.
-- Types: `intro`, `concept`, `walkthrough`, `lab prep`, `grading`. Lesson 1 of every unit is the `intro`.
+- Types: `intro`, `concept`, `walkthrough`, `lab prep`, `grading`. Lesson 1 of every unit is the `intro`, except in Unit 0 and the capstone.
 - Status: `todo`, `partial`, `done`. The next lesson is the first one that isn't `done`.
 - A lesson's record is `units/NN-unit-title/lessons/MM-lesson-title.md`, from its number and title in kebab case.
 - A sub-point prefixed `mention:` is minor. Give it a sentence or a quick drill after the lesson's main topics; it isn't the lesson's focus.
@@ -14,6 +14,25 @@
 - Lessons can be split or merged as the course goes. Update the list here, and keep the numbers of finished lessons.
 - Don't add sub-points when a lesson covers more than planned. Extra detail goes in the lesson record.
 - The lab itself happens in its own repo and isn't listed. Its progress lives in the unit's `lab.md`. After `lab prep`, the next lesson is `grading`.
+
+## Unit 0: What system design is
+Planned: Dec 29 – Jan 18 · Lab: small · Estimate: 7 hours
+
+A light, high-level unit that introduces system design and how the course works. Assume no experience with Docker or design docs. Leave load testing, percentiles, estimation and the details of a request for Unit 1.
+
+1. **What a system is, and why you design one** · concept · todo
+   - What a system is, and what designing one means
+   - Why design before building: requirements, tradeoffs, and what goes wrong without a design
+   - What a design doc is for
+2. **A tiny system, end to end** · walkthrough · todo
+   - Docker from the beginning: images, containers, ports, volumes and Compose
+   - A short design doc for one API and one database: the problem, the parts, one main flow, and how to check it works
+   - Build it, run it, replace a container and see what happens to the data
+3. **Lab prep: an RSVP list** · lab prep · todo
+   - Lab idea: an RSVP list for a club event; it starts from a clean checkout with one command, loses no RSVPs when any container is replaced, and rejects invalid RSVPs
+   - Every target is a simple check that passes or fails, with no load test
+4. **Grading** · grading · todo
+   - Before this lesson, follow the steps in [notes/test-grade-lab.md](../notes/test-grade-lab.md)
 
 ## Unit 1: Anatomy of a system
 Planned: Jan 19 – Jan 30 · Lab: small · Estimate: 15 hours
@@ -37,7 +56,6 @@ Planned: Jan 19 – Jan 30 · Lab: small · Estimate: 15 hours
 6. **Lab prep: a complete system and its breaking point** · lab prep · todo
    - Lab idea: build a complete basic system; find the load where p99 breaks, and the bottleneck that caused it
 7. **Grading** · grading · todo
-   - Before this lesson, follow the steps in [notes/test-grade-lab.md](../notes/test-grade-lab.md)
 
 ## Unit 2: The server
 Planned: Jan 31 – Feb 14 · Lab: full · Estimate: 19 hours

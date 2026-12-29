@@ -1,6 +1,6 @@
 # Test `grade-lab` on a practice lab
 
-Do this before Unit 1's grading lesson.
+Do this before Unit 0's grading lesson.
 
 The goal is to check that `grade-lab` finds mistakes we planted on purpose. The lab brief, `private/test-lab/lab.md`, and its rubric, `sealed/lab-test-rubric.md`, are ready. Both exist only on the student's Mac.
 

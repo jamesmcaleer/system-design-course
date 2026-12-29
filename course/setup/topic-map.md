@@ -11,7 +11,7 @@ Every topic considered for the course, with how familiar the student was with it
 
 **Verdict:** how the course covers the topic. Units are in the [roadmap](../../course/roadmap.md).
 
-- **core:** taught properly in unit N
+- **core:** taught properly in unit N, or at a basic level in Unit 0
 - **mention:** a sentence or a drill in unit N, so the word and its place on the map are known
 - **later:** not covered; learn it when it comes up
 
@@ -207,11 +207,11 @@ Every topic considered for the course, with how familiar the student was with it
 | Load testing | Measuring how a system behaves under traffic | never heard | U1 core |
 | Deployment strategies | Rolling, blue-green, canary releases | never heard | U7 core |
 | Feature flags | Turning code on and off without deploying | could use it | U7 core |
-| Containers (Docker) | Packaging an app with everything it needs to run | heard the word | Unit 0 |
+| Containers (Docker) | Packaging an app with everything it needs to run | heard the word | U0 core |
 | Orchestration (Kubernetes) | Running and scheduling containers across many machines | heard the word | later |
 | Infrastructure as code | Defining servers and networks in files (Terraform) | never heard | later |
 
-**Area 12 notes:** Has created a feature flag at work but not seen how flags are managed behind the scenes. Open question raised: what happens to a connected system when a feature is flagged off? Docker: heard of only; the Unit 0 Docker hello world covers the basics. Load testing is needed for the labs regardless of verdict.
+**Area 12 notes:** Has created a feature flag at work but not seen how flags are managed behind the scenes. Open question raised: what happens to a connected system when a feature is flagged off? Docker: heard of only; a hello-world exercise during setup didn't make it click, so Unit 0's walkthrough teaches it from the beginning. Load testing is needed for the labs regardless of verdict.
 
 ## 13. Security *(adjacent)*
 

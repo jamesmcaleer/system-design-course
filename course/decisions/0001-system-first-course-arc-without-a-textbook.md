@@ -20,15 +20,15 @@ Individual topics, such as caching or replication, make more sense once the stud
 
 ## Decision
 
-We will start with a complete, simple, working system in Unit 1. The units after it will go deeper in this order: one server, its database, scaling the servers, scaling the data, correctness and async work, and surviving production. A capstone will bring everything together.
+We will start with a short Unit 0 that introduces system design and how the course works. Unit 1 will show a complete, simple, working system. The units after it will go deeper in this order: one server, its database, scaling the servers, scaling the data, correctness and async work, and surviving production. A capstone will bring everything together.
 
-We will have seven units and a capstone. Correctness and async will share one unit and one lab. We will teach core topics in depth and give minor ones a brief mention.
+We will have seven main units and a capstone. Correctness and async will share one unit and one lab. We will teach core topics in depth and give minor ones a brief mention.
 
 We won't structure the course around a textbook. We won't re-plan the units until we can compare real hours with the estimates, after Unit 2.
 
 ## Consequences
 
-- The student can place each new topic in a system from the first unit on.
-- The first unit is broad and leaves many questions open until later units.
+- The student can place each new topic in a system from Unit 1 on.
+- Unit 1 is broad and leaves many questions open until later units.
 - Some topics are only mentioned, and others are left out.
 - The topic order is our own and hasn't been tested. It may need to change after Unit 2.

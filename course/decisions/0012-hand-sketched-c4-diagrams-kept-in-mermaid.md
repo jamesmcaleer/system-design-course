@@ -33,4 +33,4 @@ We won't keep diagrams in Excalidraw or other drawing tools.
 - The original sketches aren't kept, so there's no record of how a diagram started.
 - Mermaid controls the layout, so large diagrams can look awkward.
 - Mistakes in a sketch carry over into the Mermaid version, which is intended.
-- Mermaid doesn't show up in the terminal, so quick sketches in chat are plain text.
+- Mermaid doesn't show up in a terminal, so quick sketches in a terminal chat are plain text.

@@ -11,29 +11,29 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).with_name("banner.svg")
-ESTIMATED_HOURS = 125
+ESTIMATED_HOURS = 131  # the sum of the estimates in the roadmap
 SHORT = {
-    "Anatomy of a system": "Anatomy", "The server": "Server", "The database": "Database",
-    "Scaling the stateless tier": "Scaling", "Scaling the data": "Data",
+    "What system design is": "Intro", "Anatomy of a system": "Anatomy", "The server": "Server",
+    "The database": "Database", "Scaling the stateless tier": "Scaling", "Scaling the data": "Data",
     "Correctness and async": "Async", "Surviving production": "Production",
 }
 
 # units: one color per unit. off: unfinished lessons (None = a faint version of the unit's color).
 PALETTES = {
     "midnight": dict(bg="#17151f", card="#262233", text="#ffffff", sub="#cfcadd", muted="#aaa4bd", line="#b9a8ff", off=None,
-        units=["#ff6b6b", "#ff9f43", "#feca57", "#1dd1a1", "#48dbfb", "#54a0ff", "#a06bff", "#ff6bc1"]),
+        units=["#ff6b6b", "#ff9f43", "#feca57", "#a8e05f", "#1dd1a1", "#48dbfb", "#54a0ff", "#a06bff", "#ff6bc1"]),
     "sunset": dict(bg="#0b3d3a", card="#145350", text="#ffffff", sub="#d3ebe5", muted="#a5d0c8", line="#8fe3d2", off="#1d5b57",
-        units=["#fff1a8", "#ffdf6b", "#ffc145", "#ffa24c", "#ff8560", "#ff6f7d", "#f7659f", "#d977d0"]),
+        units=["#fff1a8", "#ffdf6b", "#ffc145", "#ffa24c", "#ff8560", "#ff6f7d", "#f7659f", "#d977d0", "#b08be8"]),
     "cobalt": dict(bg="#1f3fd6", card="#1832b0", text="#ffffff", sub="#dfe6ff", muted="#c3cffc", line="#ffffff", off="#3a58e6",
-        units=["#ffe14d", "#ff9ecf", "#7df0c8", "#ffb36b", "#c7b8ff", "#8fe3ff", "#ffd1dc", "#d8ff7a"]),
+        units=["#ffe14d", "#ff9ecf", "#7df0c8", "#ffb36b", "#c7b8ff", "#8fe3ff", "#ffd1dc", "#d8ff7a", "#ff8a75"]),
     "terminal": dict(bg="#050a07", card="#0d1a12", text="#d9ffe6", sub="#8fe0ab", muted="#6fbf8c", line="#35ff8a", off="#12291b",
-        units=["#0fae55", "#14c463", "#1fdb72", "#35ff8a", "#5cffa0", "#84ffb7", "#aaffcd", "#d2ffe4"]),
+        units=["#0b8a43", "#0fae55", "#14c463", "#1fdb72", "#35ff8a", "#5cffa0", "#84ffb7", "#aaffcd", "#d2ffe4"]),
     "marigold": dict(bg="#ffc220", card="#ffd666", text="#1f1700", sub="#4a3600", muted="#5c4300", line="#7a5600", off="#e6a800",
-        units=["#c81d3a", "#1d4ed8", "#0f6e66", "#9d174d", "#5b21b6", "#a63a0a", "#166534", "#1f2937"]),
+        units=["#c81d3a", "#1d4ed8", "#0f6e66", "#9d174d", "#5b21b6", "#a63a0a", "#166534", "#075985", "#1f2937"]),
     "swiss": dict(bg="#ecece8", card="#dcdcd6", text="#111111", sub="#3d3d3a", muted="#595955", line="#111111", off="#cdcdc6",
-        units=["#e10600"] * 8),
+        units=["#e10600"] * 9),
     "raspberry": dict(bg="#b8124f", card="#960c3e", text="#ffffff", sub="#ffe1ea", muted="#ffd0df", line="#ffc4d6", off="#d13a70",
-        units=["#ffe45c", "#ffffff", "#6ff0df", "#ffb14a", "#c5f56b", "#a9d8ff", "#ffc2e8", "#ffd9a0"]),
+        units=["#ffe45c", "#ffffff", "#6ff0df", "#ffb14a", "#c5f56b", "#a9d8ff", "#ffc2e8", "#ffd9a0", "#d6c4ff"]),
 }
 
 # Faint background diagram: (kind, x, y, width, height), then the lines between them.
@@ -134,9 +134,11 @@ def draw(name, units, hours):
         svg += [f'<rect x="{x}" y="135" width="{w}" height="92" rx="12" fill="{p["card"]}"/>',
                 text(x + 20, 167, title, 18, p["muted"]), text(x + 20, 203, value, size, p["text"], 600)]
 
-    # One bar per unit, one segment per lesson
+    # One bar per unit, one segment per lesson. The bars share the width of the cards above.
+    pitch = 762 / len(units)
+    bar = pitch - 12
     for i, (number, title, unit_lessons) in enumerate(units):
-        x, w = 400 + i * 95, (82 - 2 * (len(unit_lessons) - 1)) / len(unit_lessons)
+        x, w = round(400 + i * pitch, 1), (bar - 2 * (len(unit_lessons) - 1)) / len(unit_lessons)
         here = bool(current) and current[0] == number
         for k, lesson in enumerate(unit_lessons):
             is_done, is_now = lesson[3] == "done", here and current[1] == lesson[0]
@@ -147,7 +149,7 @@ def draw(name, units, hours):
             svg.append(f'<rect x="{x + k * (w + 2):.1f}" y="275" width="{w:.1f}" height="54" rx="2" fill="{color}" '
                        f'fill-opacity="{opacity}">{blink}</rect>')
         reached = here or all(l[3] == "done" for l in unit_lessons)
-        svg.append(text(x, 358, SHORT.get(title, title), 17, p["text"] if reached else p["muted"], 600 if here else 400))
+        svg.append(text(x, 358, SHORT.get(title, title), 15, p["text"] if reached else p["muted"], 600 if here else 400))
     return "\n".join(svg + ["</svg>"]) + "\n"
 
 

@@ -4,7 +4,7 @@
 
 A system design course taught by an AI agent. You learn a concept, design a system that needs it, and measure whether your design works.
 
-**Status:** Unit 0, designing the course itself. Unit 1 starts January 2027.
+**Status:** Unit 0. Unit 1 starts January 2027.
 
 ## Why
 
@@ -20,11 +20,13 @@ Code is increasingly written with AI agents. What matters more and more is under
 
 ## Units
 
+**Unit 0 is a low-stakes introduction.** It's a much shorter unit on what system design is and why it's done. Use it to get a feel for the course and decide what to change before Unit 1: the teaching style, the skills, the lesson structure, the labs and grading, or the repo layout.
+
 The [roadmap](course/roadmap.md) has every lesson, date and lab idea.
 
 | Unit | Title | Lab repo |
 |---|---|---|
-| 0 | [Designing the course](units/00-unit-zero/) | |
+| 0 | What system design is | |
 | 1 | Anatomy of a system | |
 | 2 | The server | |
 | 3 | The database | |
@@ -54,7 +56,7 @@ You should be able to read and write basic code, and use a terminal and Git.
 You need [Claude Code](https://claude.com/claude-code) (or your harness of choice), [Docker](https://www.docker.com/), Python 3 and the [GitHub CLI](https://cli.github.com/), signed in.
 
 1. Fork this repo and clone your fork.
-2. Clear any existing progress. Delete the folders for Unit 1 and up in `units/`, set every lesson in the roadmap to `todo`, and remove their links from the table above.
+2. Clear any existing progress. Delete the folders in `units/`, set every lesson in the roadmap to `todo`, and remove their links from the table above.
 3. Set your own dates in the roadmap.
 4. Run `python3 course/banner/banner.py` to reset the banner.
 5. Open your harness in the repo and run `/start-lesson`.
@@ -72,5 +74,6 @@ The structure of this course could work for other subjects where you build somet
 | [Roadmap](course/roadmap.md) | Every unit and lesson |
 | [Decisions](course/decisions/) | Why the course works the way it does |
 | [Lab template](course/lab-template/) | What every lab repo starts from |
+| [Course setup](course/setup/) | The topic map and checklist from designing the course |
 | [Notes](notes/) | Ideas saved for later |
 | [CLAUDE.md](CLAUDE.md) | The agent's instructions as the teacher |
