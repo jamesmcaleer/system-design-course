@@ -48,4 +48,4 @@ In order, once everything above is done:
 
 Problems with the skills, templates and rules, noted during lessons and fixed between them.
 
-None yet.
+- [ ] **Concept lessons don't step back to the big picture** (lesson 1): one scenario took the whole lesson, and the general takeaways came only when the student asked. `start-lesson` has no step for them.
