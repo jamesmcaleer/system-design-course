@@ -26,7 +26,7 @@ The [roadmap](course/roadmap.md) has every lesson, date and lab idea.
 
 | Unit | Title | Lab repo |
 |---|---|---|
-| 0 | What system design is | |
+| 0 | [What system design is](units/00-what-system-design-is/) | |
 | 1 | Anatomy of a system | |
 | 2 | The server | |
 | 3 | The database | |

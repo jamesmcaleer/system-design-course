@@ -20,7 +20,7 @@ Planned: Dec 29 – Jan 18 · Lab: small · Estimate: 7 hours
 
 A light, high-level unit that introduces system design and how the course works. Assume no experience with Docker or design docs. Leave load testing, percentiles, estimation and the details of a request for Unit 1.
 
-1. **What a system is, and why you design one** · concept · todo
+1. **What a system is, and why you design one** · concept · done
    - What a system is, and what designing one means
    - Why design before building: requirements, tradeoffs, and what goes wrong without a design
    - What a design doc is for
