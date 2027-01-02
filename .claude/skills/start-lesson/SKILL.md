@@ -14,6 +14,7 @@ description: Start or resume a lesson from the course roadmap. Use when the stud
 - A topic's latest rating is the current one. Skip parked questions a later record resolves.
 - If the unit has no folder in `units/`, create it and link the unit's title to it in the README's Units table.
 - State the unit, lesson title and type in one line.
+- If you have a tool that renames the session, name it `U{unit number} L{lesson number}: {lesson title}`, like `U0 L2: A tiny system, end to end`. Otherwise, skip this.
 
 ## Warm-up
 
