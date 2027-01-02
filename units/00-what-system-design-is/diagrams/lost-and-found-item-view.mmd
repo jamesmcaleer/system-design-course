@@ -1,0 +1,13 @@
+flowchart TB
+  subgraph item["Item view"]
+    i2["status<br/>name<br/>id"]:::service
+    i1["img"]:::service
+    i3["properties (editable)"]:::service
+    i4["status can be changed <u>here</u><br/>(although it also appears at top of screen)"]:::service
+    i5["save changes"]:::service
+    i2 ~~~ i3
+    i1 ~~~ i3
+    i3 ~~~ i4 ~~~ i5
+  end
+
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px

@@ -1,0 +1,21 @@
+flowchart LR
+  ui["<b>Desktop interface</b><br/>html?<br/>calls local program files to run commands<br/>updates visual state w/ program responses"]:::service
+  term["<b>Terminal</b><br/>middleman for UI + API endpt functions"]:::service
+
+  subgraph cmds["Command files"]
+    create["create"]:::service
+    read["read"]:::service
+    update["update"]:::service
+    delete["delete"]:::service
+  end
+
+  db[("<b>sqlite db</b><br/>one row per item<br/>indexed by id")]:::store
+
+  ui <--> term
+  term <--> create
+  term <--> read
+  term <--> update
+  cmds <--> db
+
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px
+  classDef store fill:#2da04433,stroke:#2da044,stroke-width:2px

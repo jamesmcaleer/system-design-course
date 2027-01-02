@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph table["Table view (main page)"]
+    t2["+ add new"]:::service
+    t1["filters"]:::service
+    t3["name | status | ▢"]:::service
+    t4["~ | ~ | ▢"]:::service
+    t5["~ | ~ | ▢"]:::service
+    t6["(clicking item opens its page)"]:::service
+    t2 ~~~ t3
+    t1 ~~~ t3
+    t3 ~~~ t4 ~~~ t5 ~~~ t6
+  end
+
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px

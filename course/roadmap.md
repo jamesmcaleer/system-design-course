@@ -24,7 +24,7 @@ A light, high-level unit that introduces system design and how the course works.
    - What a system is, and what designing one means
    - Why design before building: requirements, tradeoffs, and what goes wrong without a design
    - What a design doc is for
-2. **A tiny system, end to end** · walkthrough · todo
+2. **A tiny system, end to end** · walkthrough · done
    - Docker from the beginning: images, containers, ports, volumes and Compose
    - A short design doc for one API and one database: the problem, the parts, one main flow, and how to check it works
    - Build it, run it, replace a container and see what happens to the data

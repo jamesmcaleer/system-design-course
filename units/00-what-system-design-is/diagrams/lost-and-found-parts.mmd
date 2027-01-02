@@ -1,0 +1,10 @@
+flowchart LR
+  ui["Interface<br/>(HTML page)"]:::service
+  api["API server<br/>(exposes the endpoints)"]:::service
+  db[("Database<br/>(one row per item)")]:::store
+
+  ui -->|sends requests| api
+  api -->|reads and writes items| db
+
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px
+  classDef store fill:#2da04433,stroke:#2da044,stroke-width:2px

@@ -1,0 +1,11 @@
+flowchart TB
+  subgraph new["New item"]
+    n1["+<br/>add img"]:::service
+    n2["name"]:::service
+    n3["properties"]:::service
+    n4["* required"]:::service
+    n5["create item"]:::service
+    n1 ~~~ n2 ~~~ n3 ~~~ n4 ~~~ n5
+  end
+
+  classDef service fill:#2f81f733,stroke:#2f81f7,stroke-width:2px
